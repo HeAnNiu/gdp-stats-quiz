@@ -1,0 +1,1801 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>国民经济统计学 · 第5-6章 习题精讲（零基础到会做题）</title>
+<style>
+:root{
+  --ink:#1f2733; --sub:#5a6472; --line:#e3e7ed; --bg:#f6f8fb; --card:#ffffff;
+  --blue:#2563eb; --blue-l:#eff5ff; --green:#0f9d6e; --green-l:#e9f8f2;
+  --red:#d92d20; --red-l:#fef0ee; --amber:#b45309; --amber-l:#fff6e6;
+  --purple:#7c3aed; --purple-l:#f3edff;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  line-height:1.75;font-size:15px;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1000px;margin:0 auto;padding:28px 20px 80px}
+h1{font-size:26px;line-height:1.35;margin:0 0 8px}
+h2{font-size:21px;margin:0 0 14px;padding-left:12px;border-left:4px solid var(--blue)}
+h3{font-size:17px;margin:22px 0 10px}
+p{margin:8px 0}
+a{color:var(--blue);text-decoration:none}
+.hero{background:linear-gradient(135deg,#1e3a8a,#2563eb);color:#fff;border-radius:16px;
+  padding:30px 28px;margin-bottom:22px;box-shadow:0 10px 30px rgba(37,99,235,.18)}
+.hero h1{color:#fff}
+.hero .lead{opacity:.92;margin-top:8px;font-size:14px}
+.hero .tags{margin-top:16px;display:flex;flex-wrap:wrap;gap:8px}
+.hero .tags span{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);
+  padding:4px 11px;border-radius:20px;font-size:12.5px}
+.toc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin-bottom:26px}
+.toc h3{margin:0 0 10px;font-size:15px}
+.toc ol{margin:0;padding-left:20px}
+.toc li{margin:3px 0}
+.chapter{background:var(--card);border:1px solid var(--line);border-radius:16px;
+  padding:24px;margin-bottom:26px;box-shadow:0 2px 10px rgba(20,40,80,.04)}
+.sec{margin:22px 0 0;padding-top:18px;border-top:1px dashed var(--line)}
+.sec:first-of-type{border-top:none;padding-top:0;margin-top:0}
+.kbox{border-radius:12px;padding:14px 16px;margin:12px 0;font-size:14.5px}
+.k-blue{background:var(--blue-l);border-left:4px solid var(--blue)}
+.k-green{background:var(--green-l);border-left:4px solid var(--green)}
+.k-red{background:var(--red-l);border-left:4px solid var(--red)}
+.k-amber{background:var(--amber-l);border-left:4px solid var(--amber)}
+.k-purple{background:var(--purple-l);border-left:4px solid var(--purple)}
+.kbox b{color:var(--ink)}
+table{border-collapse:collapse;width:100%;margin:12px 0;font-size:13.5px;background:#fff}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:#f0f4fa;font-weight:600}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.q{border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:14px 0;background:#fff}
+.q .qt{font-weight:600;margin:0 0 6px}
+.q .qt .no{display:inline-block;background:var(--blue);color:#fff;border-radius:6px;
+  padding:0 8px;font-size:12.5px;margin-right:8px}
+details{margin:10px 0 0;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+summary{cursor:pointer;padding:10px 14px;background:#f8fafc;font-weight:600;color:var(--blue);
+  user-select:none;list-style:none;font-size:14px}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"▸ ";color:var(--blue)}
+details[open] summary::before{content:"▾ "}
+.dbody{padding:12px 16px;border-top:1px solid var(--line);font-size:14px}
+.ans{display:inline-block;background:var(--green-l);color:#0b7a55;border:1px solid #b7e4d2;
+  border-radius:6px;padding:2px 10px;font-weight:700;margin:2px 0 8px}
+.kp{display:inline-block;background:var(--purple-l);color:#6d28d9;border-radius:5px;
+  padding:1px 8px;font-size:12.5px;margin:0 4px 4px 0}
+.formula{font-family:"Cambria Math","Times New Roman",serif;background:#f8fafc;
+  border:1px solid var(--line);border-radius:8px;padding:8px 12px;margin:8px 0;
+  font-size:15px;overflow-x:auto}
+.step{counter-reset:s}
+.step li{margin:7px 0}
+.tag{display:inline-block;font-size:11.5px;padding:1px 7px;border-radius:5px;margin-right:6px;vertical-align:middle}
+.t-choose{background:#e0ebff;color:#1d4ed8}
+.t-multi{background:#e6f7ef;color:#0b7a55}
+.t-fill{background:#fff2d9;color:#a15c00}
+.t-judge{background:#fde8e6;color:#b42318}
+.t-short{background:#efe8ff;color:#6d28d9}
+.t-calc{background:#e0f2fe;color:#075985}
+.small{font-size:13px;color:var(--sub)}
+.hl{background:#fff3b0;padding:0 3px;border-radius:3px}
+.warn{color:var(--red);font-weight:600}
+.footer{text-align:center;color:var(--sub);font-size:12.5px;margin-top:30px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:720px){.grid2{grid-template-columns:1fr}.wrap{padding:16px 12px 60px}}
+
+/* ===== 刷题模式 ===== */
+.quiz-area{margin:12px 0 2px;padding:12px 14px;background:#fbfcff;border:1px dashed #c9d8f0;border-radius:10px}
+.qa-head{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:9px}
+.qa-head .qa-title{font-size:12.5px;font-weight:700;color:var(--blue)}
+.qa-stat{font-size:12px;color:var(--sub)}
+.qa-stat b{color:var(--red)}
+.qa-flag{margin-left:auto;font-size:12px;border:1px solid var(--line);background:#fff;border-radius:6px;padding:3px 9px;cursor:pointer;color:var(--sub)}
+.qa-flag:hover{border-color:var(--red);color:var(--red)}
+.qa-flag.on{background:var(--red-l);border-color:var(--red);color:var(--red);font-weight:700}
+.qopts{display:flex;flex-direction:column;gap:7px}
+.qopt{display:flex;align-items:flex-start;gap:10px;text-align:left;border:1px solid var(--line);background:#fff;border-radius:9px;
+  padding:8px 12px;font-size:14px;cursor:pointer;line-height:1.5;transition:background .12s,border-color .12s}
+.qopt:hover{background:var(--blue-l);border-color:#a9c6f5}
+.qopt .ol{display:inline-flex;align-items:center;justify-content:center;flex:0 0 24px;height:24px;border-radius:6px;
+  background:#eef2f8;color:#33415a;font-weight:700;font-size:13px}
+.qopt.sel{border-color:var(--blue);background:var(--blue-l)}
+.qopt.sel .ol{background:var(--blue);color:#fff}
+.qopt.correct{border-color:var(--green);background:var(--green-l)}
+.qopt.correct .ol{background:var(--green);color:#fff}
+.qopt.wrong{border-color:var(--red);background:var(--red-l)}
+.qopt.wrong .ol{background:var(--red);color:#fff}
+.qopt.dim{opacity:.55}
+.qfb{margin-top:9px;font-size:13.5px;font-weight:600;padding:0 2px;display:none}
+.qfb.show{display:block}
+.qfb.ok{color:var(--green)} .qfb.no{color:var(--red)}
+.qfb a{color:var(--blue);text-decoration:underline;cursor:pointer;margin-left:8px;font-weight:400}
+.qsub,.qself{margin-top:9px;border:1px solid var(--blue);background:var(--blue);color:#fff;border-radius:8px;
+  padding:6px 16px;font-size:13px;cursor:pointer;font-weight:600}
+.qsub:hover,.qself:hover{filter:brightness(.94)}
+.qself{background:#fff;color:var(--blue)}
+.qself.bad{border-color:var(--red);color:var(--red)}
+.qself.bad:hover{background:var(--red-l)}
+.qself-row{display:flex;gap:8px;margin-top:9px}
+.qmark{display:inline-block;font-size:11.5px;padding:1px 7px;border-radius:5px;background:var(--red-l);color:var(--red);margin-left:6px}
+
+/* 悬浮工具条 */
+.quizbar{position:fixed;right:18px;bottom:18px;z-index:50;font-family:inherit}
+.qb-toggle{width:56px;height:56px;border-radius:50%;border:none;background:var(--blue);color:#fff;font-size:22px;
+  cursor:pointer;box-shadow:0 6px 18px rgba(37,99,235,.35)}
+.qb-toggle:hover{filter:brightness(.95)}
+.qb-panel{display:none;width:288px;background:#fff;border:1px solid var(--line);border-radius:14px;
+  box-shadow:0 12px 40px rgba(20,40,80,.18);padding:16px;margin-bottom:10px}
+.qb-panel.open{display:block}
+.qb-panel h4{margin:0 0 10px;font-size:15px}
+.qb-stats{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:12px}
+.qb-stat{background:var(--bg);border-radius:9px;padding:8px 10px;text-align:center}
+.qb-stat .n{font-size:20px;font-weight:700;color:var(--blue)}
+.qb-stat .n.red{color:var(--red)}
+.qb-stat .l{font-size:11.5px;color:var(--sub)}
+.qb-btns{display:flex;flex-direction:column;gap:7px}
+.qb-btn{border:1px solid var(--line);background:#fff;border-radius:8px;padding:8px 10px;font-size:13.5px;cursor:pointer;text-align:left;color:var(--ink)}
+.qb-btn:hover{background:var(--bg)}
+.qb-btn.primary{border-color:var(--blue);color:var(--blue);font-weight:600}
+.qb-btn.warn{border-color:var(--red);color:var(--red)}
+.qb-note{font-size:11.5px;color:var(--sub);margin-top:10px;line-height:1.5}
+
+/* 错题本弹层 */
+.qmodal{display:none;position:fixed;inset:0;z-index:80;background:rgba(15,23,42,.45);align-items:flex-start;justify-content:center;padding:40px 16px}
+.qmodal.open{display:flex}
+.qmodal-box{background:#fff;border-radius:16px;width:100%;max-width:760px;max-height:86vh;display:flex;flex-direction:column;overflow:hidden}
+.qmodal-head{display:flex;align-items:center;gap:12px;padding:16px 20px;border-bottom:1px solid var(--line)}
+.qmodal-head h3{margin:0;font-size:18px}
+.qmodal-head .x{margin-left:auto;border:none;background:var(--bg);border-radius:8px;width:32px;height:32px;cursor:pointer;font-size:18px}
+.qmodal-sub{padding:10px 20px;font-size:12.5px;color:var(--sub);border-bottom:1px solid var(--line)}
+.qmodal-list{overflow-y:auto;padding:8px 20px 20px}
+.wrow{display:flex;gap:12px;align-items:flex-start;padding:12px 4px;border-bottom:1px solid var(--line);cursor:pointer}
+.wrow:hover{background:var(--bg)}
+.wrank{flex:0 0 34px;height:34px;border-radius:9px;background:var(--red-l);color:var(--red);font-weight:700;
+  display:flex;align-items:center;justify-content:center;font-size:14px}
+.wmain{flex:1;min-width:0}
+.wmain .wt{font-size:13.5px;font-weight:600;color:var(--ink);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.wmain .wm{font-size:12px;color:var(--sub);margin-top:2px}
+.wmain .wm .bad{color:var(--red);font-weight:700}
+.wempty{text-align:center;color:var(--sub);padding:40px 0;font-size:14px}
+.qtoast{position:fixed;left:50%;bottom:30px;transform:translateX(-50%);background:#1f2733;color:#fff;padding:10px 18px;
+  border-radius:10px;font-size:13.5px;z-index:120;opacity:0;pointer-events:none;transition:opacity .2s}
+.qtoast.show{opacity:1}
+.qhl{animation:qh 1.3s ease}
+@keyframes qh{0%,100%{box-shadow:none}30%{box-shadow:0 0 0 3px rgba(37,99,235,.45)}}
+@media(max-width:720px){.qb-panel{width:270px}.quizbar{right:10px;bottom:10px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<div class="hero">
+  <h1>国民经济统计学 · 第5—6章 习题精讲</h1>
+  <div class="lead">从"知识从零建立"到"独立做题"——按题型逐题拆解，答案默认折叠，先自测再看解析。</div>
+  <div class="tags">
+    <span>第5章 资金流量核算</span><span>第6章 资产负债核算</span>
+    <span>作业1 + 作业2 + 第6章作业</span><span>知识点 · 答案 · 做法 · 易错点</span>
+  </div>
+</div>
+
+<div class="toc">
+  <h3>📚 目录</h3>
+  <ol>
+    <li><a href="#how">怎么用这份讲义（做题四步法）</a></li>
+    <li><a href="#ch5">第5章 资金流量核算</a>
+      <ol>
+        <li><a href="#ch5-map">知识地图：一张图看懂本章</a></li>
+        <li><a href="#ch5-balance">先搞懂"平衡项"（账户铰链）</a></li>
+        <li><a href="#ch5-base">零基础知识点精讲</a></li>
+        <li><a href="#ch5-hw1">作业1 逐题精讲</a></li>
+        <li><a href="#ch5-hw2">作业2 逐题精讲</a></li>
+      </ol>
+    </li>
+    <li><a href="#ch6">第6章 资产负债核算</a>
+      <ol>
+        <li><a href="#ch6-map">知识地图</a></li>
+        <li><a href="#ch6-base">零基础知识点精讲</a></li>
+        <li><a href="#ch6-hw">作业 逐题精讲</a></li>
+      </ol>
+    </li>
+    <li><a href="#formula">公式速查表（考前背这一页）</a></li>
+    <li><a href="#trap">高频易错点清单</a></li>
+  </ol>
+</div>
+
+<!-- ============ 使用说明 ============ -->
+<div class="chapter" id="how">
+  <h2>0. 怎么用这份讲义（做题四步法）</h2>
+  <div class="kbox k-blue">
+    <b>每道题都按同一个套路走，做多了就成肌肉记忆：</b>
+    <ol class="step">
+      <li><b>定位知识点</b>：先判断这道题考的是"概念""账户结构""平衡关系"还是"计算"。</li>
+      <li><b>写出关键公式或定义</b>：计算题先默写公式，再往里套数。</li>
+      <li><b>判断方向</b>：资金流量表分"使用（支出/资产增加）"和"来源（收入/负债增加）"，先判断各项放哪边，这一步错了全盘皆错。</li>
+      <li><b>复核平衡</b>：账户必须"来源合计 = 使用合计"，用这个检验答案对不对。</li>
+    </ol>
+  </div>
+  <p class="small">说明：每道题的答案都放在可折叠框里，<b>建议先自己想，再点开核对</b>。计算题给出了完整分步过程，草稿纸跟着算一遍效果最好。</p>
+</div>
+
+<!-- ============ 第5章 ============ -->
+<div class="chapter" id="ch5">
+  <h2>第5章 资金流量核算</h2>
+
+  <div class="sec" id="ch5-map">
+    <h3>5.0 知识地图：一张图看懂本章</h3>
+    <p>本章就干一件事：<b>把"钱是怎么在生产、分配、消费、投资、金融环节之间流动的"记录成两张表</b>。整条主线是一条"账户链条"：</p>
+    <div class="formula" style="text-align:center;line-height:2.2">
+      生产账户 → 收入形成账户 → 原始收入分配账户 → 收入再分配账户 → 可支配收入使用账户 → 资本账户 → 金融账户
+    </div>
+    <table>
+      <tr><th>环节</th><th>回答什么问题</th><th>核心账户 / 平衡项</th></tr>
+      <tr><td>生产</td><td>创造了多少增加值？</td><td>生产账户 → 增加值</td></tr>
+      <tr><td>初次分配（收入形成）</td><td>增加值分给劳动者、政府、资产所有者各多少？</td><td>收入形成账户 → 营业盈余</td></tr>
+      <tr><td>初次分配（原始收入分配）</td><td>加上财产收入后，各部门原始收入多少？</td><td>原始收入分配账户 → 原始收入</td></tr>
+      <tr><td>再分配</td><td>通过经常转移再分一次后，可支配收入多少？</td><td>收入再分配账户 → 可支配收入</td></tr>
+      <tr><td>使用</td><td>可支配收入花掉（消费）和存下（储蓄）各多少？</td><td>可支配收入使用账户 → 储蓄</td></tr>
+      <tr><td>积累（资本）</td><td>储蓄怎么用于投资？缺/余多少资金？</td><td>资本账户 → 净金融投资</td></tr>
+      <tr><td>金融</td><td>资金余缺通过什么金融工具融通？</td><td>金融账户 → 净金融投资（与资本账户对应）</td></tr>
+    </table>
+    <div class="kbox k-amber">
+      <b>一句话记忆：</b>增加值是起点 → 经初次分配得原始收入 → 经再分配得可支配收入 → 减去消费得储蓄 → 储蓄减投资得净金融投资 → 净金融投资在金融账户里体现为金融资产与负债的变化。
+    </div>
+  </div>
+
+  <div class="sec" id="ch5-balance">
+    <h3>5.0.5 先搞懂"平衡项"——账户体系的铰链</h3>
+    <div class="kbox k-amber"><b>一句话：</b>平衡项不是虚构出来凑数的项目，而是为了让账户"来源合计 = 使用合计"而<b>倒挤出的真实差额</b>；它既是本账户的核算结果，又是下一个账户的起点，像接力棒把整条链串起来。</div>
+    <p>用家庭账本打比方：这个月收入 7586（来源），花掉 5086（最终消费），剩下的 2500 必须有个去处账才平——记一笔"总储蓄 2500"放到使用方。<b>这个倒挤出来的差额就是平衡项</b>，它不是编的，"没花掉的钱就是储蓄"有真实含义。</p>
+    <svg viewBox="0 0 680 232" width="100%" role="img" aria-label="平衡项作为账户接力棒" style="display:block;margin:10px 0;background:#fff;border:1px solid var(--line);border-radius:10px">
+      <title>平衡项是账户之间的接力棒</title>
+      <defs><marker id="balArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+      <text x="40" y="28" font-size="14" font-weight="500" fill="#633806">每个账户：来源 − 已知使用 = 平衡项 → 交给下一账户作起点</text>
+      <g font-size="12.5">
+        <rect x="40" y="44" width="180" height="46" rx="8" fill="#E6F1FB" stroke="#378ADD" stroke-width="0.5"/>
+        <text x="130" y="62" text-anchor="middle" fill="#0C447C">收入形成账户</text><text x="130" y="79" text-anchor="middle" fill="#185FA5">平衡项：营业盈余</text>
+        <rect x="250" y="44" width="180" height="46" rx="8" fill="#E6F1FB" stroke="#378ADD" stroke-width="0.5"/>
+        <text x="340" y="62" text-anchor="middle" fill="#0C447C">原始收入分配账户</text><text x="340" y="79" text-anchor="middle" fill="#185FA5">平衡项：原始收入</text>
+        <rect x="460" y="44" width="180" height="46" rx="8" fill="#E6F1FB" stroke="#378ADD" stroke-width="0.5"/>
+        <text x="550" y="62" text-anchor="middle" fill="#0C447C">收入再分配账户</text><text x="550" y="79" text-anchor="middle" fill="#185FA5">平衡项：可支配收入</text>
+        <path d="M220 67 L248 67" fill="none" stroke="#888780" stroke-width="1.5" marker-end="url(#balArrow)"/>
+        <path d="M430 67 L458 67" fill="none" stroke="#888780" stroke-width="1.5" marker-end="url(#balArrow)"/>
+        <rect x="145" y="128" width="180" height="46" rx="8" fill="#E1F5EE" stroke="#1D9E75" stroke-width="0.5"/>
+        <text x="235" y="146" text-anchor="middle" fill="#085041">收入使用账户</text><text x="235" y="163" text-anchor="middle" fill="#0F6E56">平衡项：总储蓄</text>
+        <rect x="355" y="128" width="180" height="46" rx="8" fill="#E1F5EE" stroke="#1D9E75" stroke-width="0.5"/>
+        <text x="445" y="146" text-anchor="middle" fill="#085041">资本账户</text><text x="445" y="163" text-anchor="middle" fill="#0F6E56">平衡项：净金融投资</text>
+        <path d="M550 90 L550 110 L235 110 L235 126" fill="none" stroke="#888780" stroke-width="1.5" marker-end="url(#balArrow)"/>
+        <path d="M325 151 L353 151" fill="none" stroke="#888780" stroke-width="1.5" marker-end="url(#balArrow)"/>
+      </g>
+      <text x="40" y="206" font-size="12.5" fill="#5a6472">考点：收入形成→营业盈余，原始收入分配→原始收入，收入再分配→可支配收入，收入使用→总储蓄，资本账户→净金融投资。</text>
+      <text x="40" y="224" font-size="12.5" fill="#5a6472">做题三用：①定位（问某账户平衡项就看这串）；②验算（来源合计必须等于使用合计）；③倒挤（填表里平衡项空格用"来源−已知使用"直接算）。</text>
+    </svg>
+    <div class="kbox k-blue"><b>再强调：</b>平衡项"平衡"的是账户的会计恒等式——来源合计必须等于使用合计。一笔收入不会凭空消失，"收入−花掉的=剩下的"，这个"剩下的"填回去账就平了。所以它<b>不是为了凑数虚构的项，而是这笔账的真实结果、恰好用来做平</b>。</div>
+  </div>
+
+  <div class="sec" id="ch5-base">
+    <h3>5.1 零基础知识点精讲</h3>
+
+    <h4>① 资金流量核算中的"资金"是什么？</h4>
+    <p>不是单指"钱"，而是覆盖<b>生产、分配、消费、投资、金融</b>全部活动中货币与实物的流量。整个核算由两部分组成（这是填空常考点）：</p>
+    <div class="kbox k-blue"><b>非金融交易核算（实物交易）</b> + <b>金融交易核算</b>，两者既相互联系又相互独立。</div>
+
+    <h4>② 两个致命方向："使用" vs "来源"</h4>
+    <table>
+      <tr><th>栏目</th><th>记什么</th><th>通俗理解</th></tr>
+      <tr><td><b>使用</b></td><td>支出、资金运用、资产增加</td><td>"钱花出去了 / 东西增加了"</td></tr>
+      <tr><td><b>来源</b></td><td>收入、资金来源、负债增加</td><td>"钱进来了 / 欠别人增加了"</td></tr>
+    </table>
+    <p class="small">例：劳动者报酬——企业"使用"栏记支出，住户"来源"栏记收入。生产税净额——企业"使用"，政府"来源"。</p>
+
+    <h4>③ 收入形成账户（第一个分配账户，与生产直接联系）</h4>
+    <div class="formula">增加值 = 劳动者报酬 + 生产税净额 + 固定资本消耗 + 营业盈余</div>
+    <p>起点（初始流量）是<b>增加值</b>，平衡项是<b>营业盈余</b>。</p>
+
+    <h4>④ 原始收入分配账户</h4>
+    <p>起点是上一步的<b>营业盈余</b>，加上<b>财产收入</b>（应收−应付），平衡项是<b>原始收入</b>（原始总收入 / 原始净收入）。</p>
+    <div class="kbox k-purple">
+      <b>财产收入</b>：资产所有者把资产的<b>使用权</b>（不是所有权！）让渡给别人使用获得的回报。<br>
+      产生财产收入的资产只有两类：<b>金融资产</b> 和 <b>非生产资产</b>（土地、矿藏等）。<br>
+      主要类型：<b>利息、股息（红利）、租金、其他财产收入</b>（如无形资产使用费、再投资收益/留存收益）。
+    </div>
+
+    <h4>⑤ 收入再分配账户与经常转移</h4>
+    <p>通过<b>转移</b>（单方面、无对等回报的收支）再分一次。转移分<b>经常转移</b>和<b>资本转移</b>：</p>
+    <table>
+      <tr><th>经常转移（进收入再分配账户）</th><th>资本转移（进资本账户）</th></tr>
+      <tr><td>收入税（所得税、财产税）、社会保险缴款与福利、社会救济、经常性拨款</td><td>资本税、投资补助、基建拨款、债务豁免</td></tr>
+    </table>
+    <div class="kbox k-green">
+      <b>可支配总收入 = 原始总收入 + 经常转移收入 − 经常转移支出</b><br>
+      经过收入再分配核算得到的国民经济总量指标是 <b>国民可支配总收入（GNDI）</b>。
+    </div>
+
+    <h4>⑥ 收入使用与储蓄</h4>
+    <div class="formula">总储蓄 = 可支配总收入 − 最终消费</div>
+    <p>收入使用核算的<b>核心是最终消费核算</b>。注意：核算里的"储蓄"是<b>流量</b>（收入没花掉的部分），不是日常生活说的"储蓄存款"（那是金融资产、存量）。</p>
+
+    <h4>⑦ 资本账户与净金融投资（本章计算核心）</h4>
+    <div class="formula">净金融投资 = 总储蓄 + 资本转移净额 − 资本形成总额 − 其他非金融资产净获得</div>
+    <p>净金融投资为正 = 资金<b>融出</b>（净贷出，钱有剩余）；为负 = 资金<b>融入</b>（净借入，钱不够）。这个数在金融账户里必须一致。</p>
+
+    <h4>⑧ 金融工具与几个"易混身份"</h4>
+    <table>
+      <tr><th>金融工具</th><th>谁谁的资产 / 负债</th></tr>
+      <tr><td>货币黄金、特别提款权（SDR）</td><td>只表现为持有国资产，<b>没有任何一方的负债</b>对应</td></tr>
+      <tr><td>通货（现金）</td><td>持有者的资产，发行方的负债</td></tr>
+      <tr><td>存款 / 贷款 / 证券</td><td>持有者（债权人）的资产，发行者（债务人）的负债</td></tr>
+      <tr><td>保险专门准备金</td><td><b>投保人</b>的资产，<b>保险公司</b>的负债（别记反！）</td></tr>
+    </table>
+    <div class="kbox k-red">
+      <b>股价下跌的市值损失 = 持有损益（重估价）</b>，属于资产物量/价格变化，<b>不是金融交易</b>——判断题高频陷阱。
+    </div>
+  </div>
+  <!-- ===== 作业1 ===== -->
+  <div class="sec" id="ch5-hw1">
+    <h3>5.2 第5章作业1 逐题精讲</h3>
+
+    <h4>一、单项选择题</h4>
+
+    <div class="q">
+      <p class="qt"><span class="no">1</span><span class="tag t-choose">单选</span>收入再分配形成的收支，属于（　）<br>
+      A、生产性收支　B、转移收支　C、内部收支　D、交换收支</p>
+      <details><summary>点开看答案与解析</summary><div class="dbody">
+        <div class="ans">答案：B</div>
+        <p><b>考点：</b>转移收支的概念。</p>
+        <p><b>解析：</b>收入再分配是通过"转移"（单方面、无对等回报的收支）实现的，所以再分配形成的收支就是<b>转移收支</b>。交换收支（如买卖商品）是对等的，生产性收支对应初次分配，都不属于再分配。</p>
+        <span class="kp">转移</span><span class="kp">收入再分配</span>
+      </div></details>
+    </div>
+
+    <div class="q">
+      <p class="qt"><span class="no">2</span><span class="tag t-choose">单选</span>收入分配核算的起点是（　）<br>
+      A、各机构部门的总产出　B、各机构部门的营业盈余<br>
+      C、各机构部门的增加值　D、各机构部门的总储蓄</p>
+      <details><summary>点开看答案与解析</summary><div class="dbody">
+        <div class="ans">答案：C</div>
+        <p><b>考点：</b>收入分配核算的起点。</p>
+        <p><b>解析：</b>分配的对象是"新创造的价值"，即<b>增加值</b>。收入形成账户的初始流量就是增加值。总产出含中间消耗，不能拿来分；营业盈余和储蓄都是分配过程"之后"的结果，不是起点。</p>
+        <span class="kp">收入形成账户</span><span class="kp">增加值</span>
+      </div></details>
+    </div>
+
+    <div class="q">
+      <p class="qt"><span class="no">3</span><span class="tag t-choose">单选</span>下列账户中，直接与生产相联系的账户是（　）<br>
+      A、生产账户　B、收入形成账户　C、原始收入分配账户　D、收入再分配账户</p>
+      <details><summary>点开看答案与解析</summary><div class="dbody">
+        <div class="ans">答案：B</div>
+        <p><b>考点：</b>收入形成账户的性质。课件原话："收入形成账户是与生产直接相联系的账户"。</p>
+        <p><b>解析：</b>收入形成账户核算的是<b>增加值在其生产者与生产要素提供者（劳动者、政府、资产所有者）之间的分配</b>，直接使用的是生产账户产出的增加值，所以与生产直接联系。后面两个分配账户离生产越来越远。</p>
+        <p class="small">易混：题目给了"生产账户"作干扰项。分配核算体系里，"与生产直接相联系"的标准表述专指收入形成账户。</p>
+        <span class="kp">收入形成账户</span>
+      </div></details>
+    </div>
+
+    <div class="q">
+      <p class="qt"><span class="no">4</span><span class="tag t-choose">单选</span>原始收入分配账户的初始流量和平衡项分别是（　）<br>
+      A、原始收入和营业盈余　B、营业盈余和原始收入<br>
+      C、原始收入和可支配收入　D、可支配收入和原始收入</p>
+      <details><summary>点开看答案与解析</summary><div class="dbody">
+        <div class="ans">答案：B</div>
+        <p><b>考点：</b>账户的初始流量 vs 平衡项（送分题，但要分清朝哪个方向）。</p>
+        <p><b>解析：</b>每个账户的"平衡项"是使借贷/来源与使用相等的那个项目，同时又是下一个账户的起点。<b>原始收入分配账户</b>：从上一个账户接过来的"营业盈余"是<b>初始流量</b>，本账户算出来的<b>原始收入</b>是<b>平衡项</b>。故选 B（营业盈余→原始收入）。</p>
+        <div class="kbox k-blue" style="margin-top:8px">记忆链：增加值 →〔收入形成〕→ 营业盈余 →〔原始收入分配〕→ 原始收入 →〔收入再分配〕→ 可支配收入 →〔收入使用〕→ 储蓄</div>
+        <span class="kp">账户平衡项</span>
+      </div></details>
+    </div>
+
+    <div class="q">
+      <p class="qt"><span class="no">5</span><span class="tag t-choose">单选</span>反映整个收入再分配的过程和结果的账户是（　）<br>
+      A、收入形成账户　B、原始收入分配账户<br>
+      C、可支配收入使用账户　D、收入再分配账户</p>
+      <details><summary>点开看答案与解析</summary><div class="dbody">
+        <div class="ans">答案：D</div>
+        <p><b>考点：</b>账户功能对应。</p>
+        <p><b>解析：</b>看名字就知道了——"收入<b>再分配</b>账户"反映的就是整个收入再分配的过程和结果，其平衡项是可支配收入。收入形成、原始收入分配属于<b>初次分配</b>；可支配收入使用账户核算的是消费和储蓄。</p>
+        <span class="kp">收入再分配账户</span>
+      </div></details>
+    </div>
+
+    <div class="q">
+      <p class="qt"><span class="no">6</span><span class="tag t-choose">单选</span>经过收入再分配核算得到的国民经济总量指标是（　）<br>
+      A、国内生产总值（GDP）　B、国民生产总值（GNP）<br>
+      C、国民总收入（GNI）　D、国民可支配总收入（GNDI）</p>
+      <details><summary>点开看答案与解析</summary><div class="dbody">
+        <div class="ans">答案：D</div>
+        <p><b>考点：</b>各总量指标对应哪个核算阶段（高频考点）。</p>
+        <p><b>解析：</b>记住这条对应链：</p>
+        <table>
+          <tr><th>核算阶段</th><th>得到的总量</th></tr>
+          <tr><td>生产核算</td><td>GDP（国内生产总值）</td></tr>
+          <tr><td>初次分配（原始收入）</td><td>GNI（国民总收入）</td></tr>
+          <tr><td><b>再分配</b></td><td><b>GNDI（国民可支配总收入）</b></td></tr>
+        </table>
+        <p>GDP→GNI 加的是来自国外的原始收入净额；GNI→GNDI 加的是来自国外的经常转移净额。再分配对应"可支配"三个字。</p>
+        <span class="kp">GNDI</span><span class="kp">总量指标</span>
+      </div></details>
+    </div>
+
+    <div class="q">
+      <p class="qt"><span class="no">7</span><span class="tag t-choose">单选</span>收入使用核算的核心内容是（　）<br>
+      A、中间使用核算　B、最终消费核算　C、储蓄核算　D、资本形成核算</p>
+      <details><summary>点开看答案与解析</summary><div class="dbody">
+        <div class="ans">答案：B</div>
+        <p><b>考点：</b>收入使用核算的核心。</p>
+        <p><b>解析：</b>可支配收入的使用 = 最终消费 + 储蓄。其中<b>最终消费核算是核心内容</b>（储蓄只是"没花掉的部分"，是倒挤出来的）。资本形成属于积累（资本账户），中间使用属于生产核算，都不属于收入使用核算。</p>
+        <span class="kp">最终消费</span><span class="kp">收入使用账户</span>
+      </div></details>
+    </div>
+
+    <h4>二、多项选择题</h4>
+
+    <div class="q">
+      <p class="qt"><span class="no">1</span><span class="tag t-multi">多选</span>下列账户中，属于积累账户的是（　）<br>
+      A、收入形成账户　B、资本账户　C、原始收入分配账户<br>
+      D、金融账户　E、收入再分配账户和可支配收入使用账户</p>
+      <details><summary>点开看答案与解析</summary><div class="dbody">
+        <div class="ans">答案：B、D</div>
+        <p><b>考点：</b>经常账户 vs 积累账户的划分。</p>
+        <p><b>解析：</b>账户体系分两大类：</p>
+        <ul>
+          <li><b>经常账户</b>（流量、当期生产经营）：生产账户、收入形成账户、原始收入分配账户、收入再分配账户、可支配收入使用账户。</li>
+          <li><b>积累账户</b>（资本积累与金融）：资本账户、金融账户（广义积累账户还包括资产物量其他变化账户、重估价账户）。</li>
+        </ul>
+        <p>所以 A、C、E 都是经常账户，只有 B、D 是积累账户。</p>
+        <span class="kp">积累账户</span><span class="kp">经常账户</span>
+      </div></details>
+    </div>
+
+    <div class="q">
+      <p class="qt"><span class="no">2</span><span class="tag t-multi">多选</span>收入形成账户中的劳动者报酬，包括（　）<br>
+      A、工资、奖金和津贴　B、对其员工所发放的困难补助<br>
+      C、其他劳务收入　D、对困难员工发放的救济<br>
+      E、生产单位为员工向社会保险单位支付的社会保障缴款</p>
+      <details><summary>点开看答案与解析</summary><div class="dbody">
+        <div class="ans">答案：A、B、C、E</div>
+        <p><b>考点：</b>劳动者报酬的构成范围——必须和"雇主"这个身份挂钩。</p>
+        <p><b>解析：</b>劳动者报酬是<b>雇员因其劳动从雇主（生产单位）获得的各种报酬</b>，包括：</p>
+        <ul>
+          <li>工资、奖金、津贴（A）；</li>
+          <li>实物报酬/实物社会转移，如单位发给员工的困难补助、免费工作餐等（B）；</li>
+          <li>其他劳务收入（C）；</li>
+          <li>雇主为雇员向社保机构缴纳的社会保障缴款（E）——这笔钱虽没直接发到员工手里，但属于劳动者报酬。</li>
+        </ul>
+        <p><b>排除 D：</b>"对困难员工发放的救济"——救济属于<b>社会福利/经常转移</b>（一般是政府或社会出于救助目的发放），不是雇主按劳动付出的报酬。注意区分 B（单位发的困难补助，算报酬）和 D（救济，算转移），这是本题的关键陷阱。</p>
+        <span class="kp">劳动者报酬</span><span class="kp">经常转移</span>
+      </div></details>
+    </div>
+
+    <div class="q">
+      <p class="qt"><span class="no">3</span><span class="tag t-multi">多选</span>下列中，属于生产税的是（　）<br>
+      A、水电费附加费　B、所得税　C、营业税<br>
+      D、遗产税　E、固定资产使用税</p>
+      <details><summary>点开看答案与解析</summary><div class="dbody">
+        <div class="ans">答案：A、C、E</div>
+        <p><b>考点：</b>生产税 vs 收入税/财产税。</p>
+        <p><b>解析：</b><b>生产税</b>是"针对生产活动和生产经营环节"征收的税，与产品生产、销售、使用相关：营业税、增值税、消费税、水电费附加、固定资产使用税（车船使用税、房产税、土地使用税等）都属于生产税。选 A、C、E。</p>
+        <p><b>排除：</b>所得税（B）针对所得收入征收、遗产税（D）针对财产继承征收，二者都属于<b>经常转移中的收入税/财产税</b>，进收入再分配账户，不是生产税。</p>
+        <div class="kbox k-amber" style="margin-top:8px"><b>判断口诀：</b>跟"生产/经营行为"挂钩的是生产税；跟"收入/财富"挂钩的是收入税财产税（转移）。</div>
+        <span class="kp">生产税净额</span><span class="kp">经常转移</span>
+      </div></details>
+    </div>
+
+    <div class="q">
+      <p class="qt"><span class="no">4</span><span class="tag t-multi">多选</span>下列中，属于经常转移的是（　）<br>
+      A、财政对财大的经常性拨款　B、财政对财大的基建拨款<br>
+      C、向政府缴纳增值税　D、向政府缴纳所得税和财产税<br>
+      E、住户向社保部门缴款</p>
+      <details><summary>点开看答案与解析</summary><div class="dbody">
+        <div class="ans">答案：A、D、E</div>
+        <p><b>考点：</b>经常转移的识别。</p>
+        <p><b>解析：</b></p>
+        <ul>
+          <li>A 财政经常性拨款：无对等回报的经常性资金转移，属经常转移 ✓</li>
+          <li>D 所得税和财产税：收入税财产税是典型的经常转移 ✓</li>
+          <li>E 住户社保缴款：社会保险缴款属经常转移 ✓</li>
+        </ul>
+        <p><b>排除：</b>B 基建拨款形成固定资产，属于<b>资本转移</b>（进资本账户）；C 增值税是<b>生产税</b>，不是转移。</p>
+        <span class="kp">经常转移</span><span class="kp">资本转移</span>
+      </div></details>
+    </div>
+
+    <div class="q">
+      <p class="qt"><span class="no">5</span><span class="tag t-multi">多选</span>下列中可作为消费处理的是（　）<br>
+      A、面包厂生产面包消耗的面粉　B、住户生活中耗费的面粉<br>
+      C、为员工提供的工作服　D、以福利形式发放给员工衣服<br>
+      E、住户文化娱乐生活支出</p>
+      <details><summary>点开看答案与解析</summary><div class="dbody">
+        <div class="ans">答案：B、D、E</div>
+        <p><b>考点：</b>"消费"的界定——必须进入最终消费，不能是中间消耗。</p>
+        <p><b>解析：</b>的最终消费支出指常住单位为满足物质、文化和精神生活需要购买的货物和服务。</p>
+        <ul>
+          <li>B 住户生活中消耗的面粉：居民最终消费 ✓</li>
+          <li>D 以福利形式发给员工的衣服：属于实物报酬，最终由住户消费，计为消费 ✓</li>
+          <li>E 住户文化娱乐支出：服务消费 ✓</li>
+        </ul>
+        <p><b>排除：</b>A 面包厂消耗的面粉是<b>中间消耗</b>（作为生产投入，不是最终使用）；C 工作服是生产单位为生产而购买的，作为<b>中间消耗或固定资本形成</b>，不是消费。</p>
+        <span class="kp">最终消费</span><span class="kp">中间消耗</span>
+      </div></details>
+    </div>
+
+    <h4>三、填空题</h4>
+
+    <div class="q">
+      <p class="qt"><span class="no">1</span><span class="tag t-fill">填空</span>国民收入初次分配发生在________领域，再分配则是在________范围内进行的。</p>
+      <details><summary>点开看答案与解析</summary><div class="dbody">
+        <div class="ans">答案：生产（物质生产）领域；整个社会（全社会）范围</div>
+        <p><b>解析：</b>初次分配直接依附于生产过程，在<b>生产领域</b>内进行（增加值在各生产要素间分配）；再分配则突破生产领域，通过转移在<b>全社会范围内</b>进行（政府、社保、各机构单位之间）。</p>
+      </div></details>
+    </div>
+
+    <div class="q">
+      <p class="qt"><span class="no">2</span><span class="tag t-fill">填空</span>产生财产收入的资产只是某些特定类型的资产，包括________和________。</p>
+      <details><summary>点开看答案与解析</summary><div class="dbody">
+        <div class="ans">答案：金融资产；非生产资产（如土地、矿藏等自然资源）</div>
+        <p><b>解析：</b>不是所有资产都能带来财产收入。生产出来的资产（如机器、存货）本身不产生财产收入，只有被"借给别人用"才会产生回报。能产生财产收入的是<b>金融资产</b>（存贷款、证券等）和<b>非生产资产</b>（土地、地下矿藏、无形资产等）。</p>
+        <span class="kp">财产收入</span>
+      </div></details>
+    </div>
+
+    <div class="q">
+      <p class="qt"><span class="no">3</span><span class="tag t-fill">填空</span>出租生产资产的租金对于出租者而言，应作为________处理；对于承租者而言，应作为________处理。</p>
+      <details><summary>点开看答案与解析</summary><div class="dbody">
+        <div class="ans">答案：财产收入（来源）；生产费用/生产成本（中间消耗，使用）</div>
+        <p><b>解析：</b>同一笔租金，站在不同机构单位角度性质不同：<b>出租者</b>让渡资产使用权获得回报 → 财产收入（记来源）；<b>承租者</b>为使用资产付出代价 → 生产费用/中间消耗（记使用）。这是"同一交易、两边不同性质"的典型例子。</p>
+      </div></details>
+    </div>
+
+    <div class="q">
+      <p class="qt"><span class="no">4</span><span class="tag t-fill">填空</span>国民收入包括________和________两个指标。</p>
+      <details><summary>点开看答案与解析</summary><div class="dbody">
+        <div class="ans">答案：国民总收入（GNI）；国民净收入（NNI）</div>
+        <p><b>解析：</b>国民总收入是"总"口径（含固定资本消耗），国民净收入是"净"口径 = 国民总收入 − 固定资本消耗。两者构成国民收入指标。这里不要答成 GDP 和 GNI——GDP 是生产概念，不是"国民收入"指标。</p>
+      </div></details>
+    </div>
+
+    <div class="q">
+      <p class="qt"><span class="no">5</span><span class="tag t-fill">填空</span>GNI = GDP + ________ − ________。</p>
+      <details><summary>点开看答案与解析</summary><div class="dbody">
+        <div class="ans">答案：来自国外的原始收入（要素收入）；付给国外的原始收入（要素收入）</div>
+        <p><b>解析：</b>GNI（国民总收入）= GDP + 来自国外的劳动者报酬和财产收入净额。也就是加上本国从国外获得的原始收入，减去支付给国外的原始收入。这是从"国内（属地）"口径转向"国民（属人）"口径的关键公式。</p>
+        <div class="formula">GNI = GDP +（来自国外的劳动者报酬 + 财产收入）−（付给国外的劳动者报酬 + 财产收入）</div>
+      </div></details>
+    </div>
+
+    <h4>四、判断题</h4>
+
+    <div class="q">
+      <p class="qt"><span class="no">1</span><span class="tag t-judge">判断</span>实物交易所包括的内容与整个国民经济核算的对象应该具有一致性，尤其是要与GDP核算中的生产核算范围保持系统一致。（　）</p>
+      <details><summary>点开看答案与解析</summary><div class="dbody">
+        <div class="ans">答案：正确（√）</div>
+        <p><b>解析：</b>实物交易（货物和服务交易）的核算范围必须与整个国民经济核算、特别是 GDP 的生产范围一致，这样各部分数据才能衔接、可比。说法正确。</p>
+      </div></details>
+    </div>
+
+    <div class="q">
+      <p class="qt"><span class="no">2</span><span class="tag t-judge">判断</span>分配与消费过程中出现的收支是指货币收支或现金收支。（　）</p>
+      <details><summary>点开看答案与解析</summary><div class="dbody">
+        <div class="ans">答案：错误（×）</div>
+        <p><b>解析：</b>分配与消费中的收支<b>既包括货币收支，也包括实物收支</b>。例如实物报酬（单位发的衣服、免费餐）、实物社会转移、以物易物等都是实物形式的收支。说"仅指货币或现金收支"缩小了范围，错误。</p>
+      </div></details>
+    </div>
+
+    <div class="q">
+      <p class="qt"><span class="no">3</span><span class="tag t-judge">判断</span>财产收入是指由于资产的所有者将其所拥有资产的所有权让渡给其他单位使用而从对方获得的回报。（　）</p>
+      <details><summary>点开看答案与解析</summary><div class="dbody">
+        <div class="ans">答案：错误（×）</div>
+        <p><b>解析：</b>经典文字陷阱！财产收入让渡的是资产的<b>使用权</b>，不是<b>所有权</b>。如果把所有权让渡出去，那就是资产买卖（资产所有权转移），不是财产收入了。把"使用权"偷换成"所有权"就是错误。</p>
+        <span class="kp">财产收入</span>
+      </div></details>
+    </div>
+
+    <div class="q">
+      <p class="qt"><span class="no">4</span><span class="tag t-judge">判断</span>国民总收入是指一国所有常住单位在一定时期内收入再分配的最终结果。（　）</p>
+      <details><summary>点开看答案与解析</summary><div class="dbody">
+        <div class="ans">答案：错误（×）</div>
+        <p><b>解析：</b>国民总收入（GNI）是<b>初次分配</b>的结果。收入<b>再分配</b>的最终结果是<b>国民可支配总收入（GNDI）</b>。把两者混为一谈就错。记住：GNI=初次分配，GNDI=再分配。</p>
+      </div></details>
+    </div>
+
+    <div class="q">
+      <p class="qt"><span class="no">5</span><span class="tag t-judge">判断</span>可支配收入使用账户中的平衡项"储蓄"，在含义上与日常生活中的"储蓄存款"中的"储蓄"相同。（　）</p>
+      <details><summary>点开看答案与解析</summary><div class="dbody">
+        <div class="ans">答案：错误（×）</div>
+        <p><b>解析：</b>两者含义<b>不同</b>：</p>
+        <ul>
+          <li>核算中的"储蓄"= 可支配收入 − 最终消费，是<b>流量</b>概念，是投资的资金来源；</li>
+          <li>日常"储蓄存款"是居民在银行的存款，是一种<b>金融资产、存量</b>概念。</li>
+        </ul>
+        <p>储蓄不一定表现为银行存款，也可能用于购买股票、房子等。</p>
+      </div></details>
+    </div>
+
+    <h4>五、简答题</h4>
+
+    <div class="q">
+      <p class="qt"><span class="no">1</span><span class="tag t-short">简答</span>什么是财产收入？财产收入有哪些类型？</p>
+      <details><summary>点开看参考答案与答题要点</summary><div class="dbody">
+        <p><b>定义：</b>财产收入是指资产的所有者将资产的<b>使用权</b>让渡给其他机构单位使用，而从对方获得的回报。它是收入初次分配的重要内容。</p>
+        <p><b>产生财产收入的资产</b>限于两类：<b>金融资产</b>（如存款、贷款、证券）和<b>非生产资产</b>（如土地、矿藏等自然资源及无形资产）。</p>
+        <p><b>主要类型：</b></p>
+        <ol>
+          <li><b>利息</b>：存款、贷款等金融资产的回报；</li>
+          <li><b>股息（红利）</b>：股权投资的回报；</li>
+          <li><b>租金</b>：出租土地、房屋等生产资产的回报；</li>
+          <li><b>其他财产收入</b>：如无形资产使用费（专利、商标、版权使用费）、再投资收益（如外商投资企业的留存收益）等。</li>
+        </ol>
+        <div class="kbox k-amber" style="margin-top:8px"><b>答题拿分点：</b>①"使用权"三个字必须出现（不是所有权）；②点出两类资产；③四类主要类型写全。</div>
+      </div></details>
+    </div>
+
+    <div class="q">
+      <p class="qt"><span class="no">2</span><span class="tag t-short">简答</span>什么是转移？转移有哪些类型？</p>
+      <details><summary>点开看参考答案与答题要点</summary><div class="dbody">
+        <p><b>定义：</b>转移是指一个机构单位向另一个机构单位提供货物、服务或资产，而<b>没有从对方获得任何货物、服务或资产作为回报</b>的交易。其核心特征是<b>单方面、无对等回报</b>。</p>
+        <p><b>类型：</b>按转移标的的性质分为两类——</p>
+        <ol>
+          <li><b>经常转移</b>：不涉及资产所有权转移、也不与资本形成挂钩，影响当期可支配收入。包括：收入税（所得税、财产税）、社会保险缴款和社会保险福利、社会救济与福利、政府间的经常性拨款等。</li>
+          <li><b>资本转移</b>：涉及资产所有权的转移或与资本形成相关，记入资本账户。包括：资本税、投资补助、基建拨款、债务豁免、固定资产的大宗转让等。</li>
+        </ol>
+        <div class="kbox k-amber" style="margin-top:8px"><b>答题拿分点：</b>①"单方面、无对等回报"是转移的本质；②必须分出经常转移和资本转移两类，并各举 2—3 个例子；③说明经常转移影响可支配收入、资本转移进资本账户。</div>
+      </div></details>
+    </div>
+
+    <h4>六、核算业务题</h4>
+
+    <div class="q">
+      <p class="qt"><span class="no">1</span><span class="tag t-calc">核算题</span>某地区企业部门资料：（1）当期增加值 2800 亿元，其中劳动报酬 1300 亿元，生产税净额 300 亿元，固定资本消耗 200 亿元；（2）当期利息收入 10 亿元，利息支出 35 亿元，对股东发放红利 800 亿元，来自其他单位的投资收益 200 亿元，土地租金净支出 5 亿元，无形资产使用费净支出 8 亿元，外商企业中的留存收益 15 亿元。要求：计算企业部门财产收入净额、原始总收入和原始净收入，并编制原始收入分配账户。</p>
+      <details><summary>点开看完整解题过程</summary><div class="dbody">
+        <div class="kbox k-blue"><b>思路：</b>第一步用"增加值 = 劳动报酬 + 生产税净额 + 固定资本消耗 + 营业盈余"倒挤营业盈余；第二步把财产收入分收入方、支出方，求净额；第三步用原始收入分配账户的平衡关系求原始收入。</div>
+
+        <p><b>第1步：求营业盈余</b></p>
+        <div class="formula">营业盈余（总）= 增加值 − 劳动者报酬 − 生产税净额 = 2800 − 1300 − 300 = 1200（亿元）<br>
+        营业盈余（净）= 营业盈余（总）− 固定资本消耗 = 1200 − 200 = 1000（亿元）</div>
+
+        <p><b>第2步：求财产收入净额</b></p>
+        <p>先分清收入（来源）和支出（使用）：</p>
+        <table>
+          <tr><th>财产收入（来源方 / 收进来的）</th><th class="num">金额</th><th>财产支出（使用方 / 付出去的）</th><th class="num">金额</th></tr>
+          <tr><td>利息收入</td><td class="num">10</td><td>利息支出</td><td class="num">35</td></tr>
+          <tr><td>来自其他单位的投资收益</td><td class="num">200</td><td>对股东发放红利</td><td class="num">800</td></tr>
+          <tr><td>外商企业中的留存收益</td><td class="num">15</td><td>土地租金净支出</td><td class="num">5</td></tr>
+          <tr><td></td><td class="num"></td><td>无形资产使用费净支出</td><td class="num">8</td></tr>
+          <tr><td><b>收入合计</b></td><td class="num"><b>225</b></td><td><b>支出合计</b></td><td class="num"><b>848</b></td></tr>
+        </table>
+        <div class="formula">财产收入净额 = 财产收入 − 财产支出 = 225 − 848 = <b>−623（亿元）</b></div>
+        <p class="small">注：留存收益属于"再投资收益"，是企业从外商投资企业分得的财产收入，计入收入方。若老师按"外商企业留存收益属对付给国外的回报"处理，则净额为 −653，原始总收入 547、原始净收入 347——请以课堂口径为准，方法与步骤完全相同。</p>
+
+        <p><b>第3步：求原始总收入与原始净收入</b></p>
+        <div class="formula">原始总收入 = 营业盈余（总）+ 财产收入净额 = 1200 + (−623) = <b>577（亿元）</b><br>
+        原始净收入 = 原始总收入 − 固定资本消耗 = 577 − 200 = <b>377（亿元）</b><br>
+        （或：原始净收入 = 营业盈余（净）+ 财产收入净额 = 1000 − 623 = 377）</div>
+
+        <p><b>第4步：编制原始收入分配账户</b></p>
+        <table>
+          <tr><th>使用</th><th class="num">金额</th><th>来源</th><th class="num">金额</th></tr>
+          <tr><td>财产收入支出</td><td class="num">848</td><td>营业盈余（总）</td><td class="num">1200</td></tr>
+          <tr><td>原始总收入（平衡项）</td><td class="num">577</td><td>财产收入</td><td class="num">225</td></tr>
+          <tr><td><b>合计</b></td><td class="num"><b>1425</b></td><td><b>合计</b></td><td class="num"><b>1425</b></td></tr>
+        </table>
+        <div class="kbox k-green"><b>复核：</b>来源合计 1200+225=1425，使用合计 848+577=1425，左右相等 ✓，账户编制正确。这就是"用平衡关系验算"的方法。</div>
+      </div></details>
+    </div>
+  </div>
+
+  <!-- ===== 作业2 ===== -->
+  <div class="sec" id="ch5-hw2">
+    <h3>5.3 第5章作业2 逐题精讲</h3>
+
+    <h4>一、单项选择题</h4>
+
+    <div class="q">
+      <p class="qt"><span class="no">1</span><span class="tag t-choose">单选</span>资金流量表中非金融交易核算的起点是（　）<br>
+      A、各机构部门的总产出　B、各机构部门的营业盈余<br>
+      C、各机构部门的增加值　D、各机构部门的总储蓄</p>
+      <details><summary>点开看答案与解析</summary><div class="dbody">
+        <div class="ans">答案：C</div>
+        <p><b>考点：</b>资金流量表非金融交易部分的起点。</p>
+        <p><b>解析：</b>非金融交易核算从<b>增加值</b>开始——它是生产成果，也是整个收入分配链条的起点。总产出还没扣除中间消耗，营业盈余是分配后的结果，总储蓄是使用核算的结果，都不是起点。</p>
+      </div></details>
+    </div>
+
+    <div class="q">
+      <p class="qt"><span class="no">2</span><span class="tag t-choose">单选</span>资金流量表，一般采用的交叉结构是（　）<br>
+      A、交易项目×机构部门　B、交易项目×交易项目<br>
+      C、机构部门×交易项目　D、机构部门×机构部门</p>
+      <details><summary>点开看答案与解析</summary><div class="dbody">
+        <div class="ans">答案：A</div>
+        <p><b>考点：</b>资金流量表的表式结构。</p>
+        <p><b>解析：</b>资金流量表采用<b>"交易项目 × 机构部门"的矩阵（交叉）结构</b>：横行（行标题）按<b>交易项目</b>列示（增加值、劳动者报酬、生产税净额……），纵列按<b>机构部门</b>分列（非金融企业、金融机构、政府、住户、国外），每个部门再分"使用""来源"两栏。行是交易项目、列是部门，即"交易项目×机构部门"，选 A。</p>
+        <p class="small">注意：C"机构部门×交易项目"只是把说法反过来了，标准表述按课件为"交易项目×机构部门"。</p>
+      </div></details>
+    </div>
+
+    <div class="q">
+      <p class="qt"><span class="no">3</span><span class="tag t-choose">单选</span>在资金流量表中，每个机构部门列出"使用"、"来源"两个栏目，这两个栏目分别记录（　）<br>
+      A、支出和资金流出　B、支出和资金流入<br>
+      C、收入和资金流出　D、收入和资金流入</p>
+      <details><summary>点开看答案与解析</summary><div class="dbody">
+        <div class="ans">答案：B</div>
+        <p><b>考点：</b>使用栏与来源栏的记录内容（本章最核心的方向问题）。</p>
+        <p><b>解析：</b>"使用"栏记录各部门的<b>支出（资金运用）</b>，"来源"栏记录各部门的<b>收入（资金来源 / 资金流入）</b>。所以是"支出和资金流入"，选 B。这一条务必刻在脑子里，后面填表题全靠它。</p>
+        <span class="kp">使用=支出</span><span class="kp">来源=收入</span>
+      </div></details>
+    </div>
+
+    <div class="q">
+      <p class="qt"><span class="no">4</span><span class="tag t-choose">单选</span>下列说法中不正确的是（　）<br>
+      A、货币黄金只为央行的资产，不表现为任何一方的负债<br>
+      B、通货是持有者的资产，发行方的负债<br>
+      C、证券是持有者的资产，发行者的负债<br>
+      D、保险专门准备金是保险公司的资产，投保人的负债</p>
+      <details><summary>点开看答案与解析</summary><div class="dbody">
+        <div class="ans">答案：D</div>
+        <p><b>考点：</b>金融工具的资产/负债对应关系。</p>
+        <p><b>解析：</b>D 说反了。<b>保险专门准备金是投保人的资产、保险公司的负债</b>——因为准备金最终要以赔付/给付形式还给投保人，是保险公司欠投保人的。A、B、C 说法都正确，其中 A 是特例：货币黄金是金融资产但没有对应负债，这是常考的例外。</p>
+      </div></details>
+    </div>
+
+    <div class="q">
+      <p class="qt"><span class="no">5</span><span class="tag t-choose">单选</span>以下不属于金融交易的是（　）<br>
+      A、银行发放贷款　B、用银行存款购买股票<br>
+      C、购买人身保险　D、股价下跌导致市值的损失</p>
+      <details><summary>点开看答案与解析</summary><div class="dbody">
+        <div class="ans">答案：D</div>
+        <p><b>考点：</b>金融交易的界定。</p>
+        <p><b>解析：</b>金融交易是金融资产/负债的产生、转移和清偿。A（贷款）、B（存款换股票，金融工具转换）、C（保险，形成保险准备金）都是金融交易。D 股价下跌的市值损失是价格变动造成的<b>持有损益（重估价）</b>，没有发生实际交易，不属于金融交易。这是判断题、选择题反复考的点。</p>
+        <span class="kp">持有损益</span>
+      </div></details>
+    </div>
+
+    <h4>二、多项选择题</h4>
+
+    <div class="q">
+      <p class="qt"><span class="no">1</span><span class="tag t-multi">多选</span>资金流量核算中的资金包括（　）<br>
+      A、收入分配活动中的资金　B、生产活动中的资金　C、消费活动中的资金<br>
+      D、投资活动中的资金　E、金融活动中的资金</p>
+      <details><summary>点开看答案与解析</summary><div class="dbody">
+        <div class="ans">答案：A、B、C、D、E（全选）</div>
+        <p><b>考点：</b>"资金"的广义含义。</p>
+        <p><b>解析：</b>资金流量核算中的"资金"不是狭义的现金，而是贯穿国民经济运行全过程的资金，涵盖<b>生产、分配、消费、投资（积累）、金融</b>各个环节的活动。所以五项全选。</p>
+      </div></details>
+    </div>
+
+    <div class="q">
+      <p class="qt"><span class="no">2</span><span class="tag t-multi">多选</span>资金流量表行标题主要按交易项目列示，具体包括（　）<br>
+      A、国民收入初次分配再分配项目　B、可支配收入和使用项目<br>
+      C、各个机构部门　D、非金融投资项目　E、金融交易项目</p>
+      <details><summary>点开看答案与解析</summary><div class="dbody">
+        <div class="ans">答案：A、B、D、E</div>
+        <p><b>考点：</b>资金流量表的行列结构。</p>
+        <p><b>解析：</b><b>行标题</b>是交易项目，包括：初次分配和再分配项目、可支配收入和使用项目、非金融投资项目、金融交易项目（A、B、D、E）。<b>机构部门是列标题</b>（C），不是行标题，排除。</p>
+        <div class="kbox k-blue" style="margin-top:8px"><b>口诀：</b>行是"交易项目"，列是"机构部门"。C 属于列，一定不选。</div>
+      </div></details>
+    </div>
+
+    <div class="q">
+      <p class="qt"><span class="no">3</span><span class="tag t-multi">多选</span>按照交易活动的性质可将交易活动分为（　）<br>
+      A、经常性收支　B、生产性收支　C、投资性收支<br>
+      D、非金融交易　E、金融交易</p>
+      <details><summary>点开看答案与解析</summary><div class="dbody">
+        <div class="ans">答案：D、E</div>
+        <p><b>考点：</b>交易按"性质"的基本分类。</p>
+        <p><b>解析：</b>按交易活动性质，分为两大类：<b>非金融交易（实物交易）</b>和<b>金融交易</b>。A、B、C 是按其他标准（收支频率、所属环节）的细分，不是"按性质"的基本划分。资金流量表也正是分成"非金融交易"和"金融交易"两张表。</p>
+      </div></details>
+    </div>
+
+    <div class="q">
+      <p class="qt"><span class="no">4</span><span class="tag t-multi">多选</span>下列中，属于非金融投资范围的是（　）<br>
+      A、购买非金融资产　B、出租非金融资产　C、出售非金融资产<br>
+      D、转移或自行生产非金融资产　E、固定资本消耗</p>
+      <details><summary>点开看答案与解析</summary><div class="dbody">
+        <div class="ans">答案：A、C、D</div>
+        <p><b>考点：</b>非金融投资（非金融资产的净交易）的范围。</p>
+        <p><b>解析：</b>非金融投资核算机构单位通过交易<b>获得或处置非金融资产</b>的流量，包括购买（A）、出售（C，作为负的获得）、转移或自行生产（D）等方式。<b>排除：</b>B 出租非金融资产是让渡使用权的服务交易（产生财产收入/租金），不是资产所有权的投资；E 固定资本消耗是资产价值的损耗，不是交易，不属于投资。</p>
+        <span class="kp">非金融投资</span>
+      </div></details>
+    </div>
+
+    <h4>三、填空题</h4>
+
+    <div class="q">
+      <p class="qt"><span class="no">1</span><span class="tag t-fill">填空</span>我国国民经济资金流量核算包括________和________两个既相互联系又相互独立的组成部分。</p>
+      <details><summary>点开看答案与解析</summary><div class="dbody">
+        <div class="ans">答案：非金融交易核算（实物交易核算）；金融交易核算</div>
+        <p><b>解析：</b>资金流量核算由两大部分构成：非金融交易（实物交易）核算和金融交易核算。二者通过"净金融投资"这个平衡项衔接起来——非金融交易的平衡项等于金融交易的平衡项。</p>
+      </div></details>
+    </div>
+
+    <div class="q">
+      <p class="qt"><span class="no">2</span><span class="tag t-fill">填空</span>金融资产应满足经济资产的两个必要条件是________和________。</p>
+      <details><summary>点开看答案与解析</summary><div class="dbody">
+        <div class="ans">答案：所有权确定（为某机构单位所拥有或控制）；具有经济价值（能为其所有者带来经济利益）</div>
+        <p><b>解析：</b>经济资产的两个必要条件：①<b>权利明确</b>——必须为某个机构单位所拥有或控制；②<b>有价值</b>——能为其所有者带来未来经济利益。两个条件缺一不可。这也是第6章判断"空气、海水是不是资产"的依据。</p>
+      </div></details>
+    </div>
+
+    <div class="q">
+      <p class="qt"><span class="no">3</span><span class="tag t-fill">填空</span>一个部门的净金融投资为正，说明该部门是资金________部门；净金融投资为负，说明该部门是资金________部门。</p>
+      <details><summary>点开看答案与解析</summary><div class="dbody">
+        <div class="ans">答案：融出（净贷出/资金盈余）；融入（净借入/资金短缺）</div>
+        <p><b>解析：</b>净金融投资 = 总储蓄 + 资本转移净额 − 资本形成总额。结果为正说明收入扣除投资后还有剩余，钱借给别人 → 资金<b>融出</b>（净贷出）；为负说明钱不够花，需要从外部借入 → 资金<b>融入</b>（净借入）。住户通常是融出部门，企业通常是融入部门。</p>
+      </div></details>
+    </div>
+
+    <div class="q">
+      <p class="qt"><span class="no">4</span><span class="tag t-fill">填空</span>在资金流量表中，非金融交易记录生产、分配、消费与________；金融交易记录各类金融资产和________的变动。</p>
+      <details><summary>点开看答案与解析</summary><div class="dbody">
+        <div class="ans">答案：投资（积累/资本形成）；负债</div>
+        <p><b>解析：</b>非金融交易记录生产、分配、消费和<b>投资（积累）</b>活动；金融交易记录各类<b>金融资产和负债</b>的变动。二者共同构成完整的资金流量核算。</p>
+      </div></details>
+    </div>
+
+    <div class="q">
+      <p class="qt"><span class="no">5</span><span class="tag t-fill">填空</span>股价下跌带来的市值损失属于________，不属于________。</p>
+      <details><summary>点开看答案与解析</summary><div class="dbody">
+        <div class="ans">答案：持有损益（重估价损益）；金融交易</div>
+        <p><b>解析：</b>股价下跌是市场价格变动导致的资产价值缩水，是账面价值变化，没有发生实际交易，属于持有损益（负的持有损益），不是金融交易。这个点在本章反复出现（单选5、判断1），务必掌握。</p>
+      </div></details>
+    </div>
+
+    <h4>四、判断题</h4>
+
+    <div class="q">
+      <p class="qt"><span class="no">1</span><span class="tag t-judge">判断</span>价格变动带来的资产市值变化不是金融交易。（　）</p>
+      <details><summary>点开看答案与解析</summary><div class="dbody">
+        <div class="ans">答案：正确（√）</div>
+        <p><b>解析：</b>价格变动导致的是持有损益（重估价），没有实际的资产交易发生，因此不是金融交易。说法正确。</p>
+      </div></details>
+    </div>
+
+    <div class="q">
+      <p class="qt"><span class="no">2</span><span class="tag t-judge">判断</span>非金融投资就是资本形成，核算机构单位获得的非金融资产的交易流量。（　）</p>
+      <details><summary>点开看答案与解析</summary><div class="dbody">
+        <div class="ans">答案：错误（×）</div>
+        <p><b>解析：</b>非金融投资<b>不完全等同于</b>资本形成。非金融投资 = 资本形成总额（固定资本形成、存货变动、贵重物品净获得）+ <b>非生产资产的净交易</b>（如土地、矿藏、无形资产的净获得）等。资本形成只是非金融投资的主体部分，二者不能画等号。</p>
+      </div></details>
+    </div>
+
+    <div class="q">
+      <p class="qt"><span class="no">3</span><span class="tag t-judge">判断</span>出租固定资产属于非金融投资活动。（　）</p>
+      <details><summary>点开看答案与解析</summary><div class="dbody">
+        <div class="ans">答案：错误（×）</div>
+        <p><b>解析：</b>出租固定资产是让渡资产使用权的服务交易，出租方获得<b>租金（财产收入）</b>，属于收入分配核算，不涉及资产所有权的获得或处置，因此不是非金融投资活动。</p>
+      </div></details>
+    </div>
+
+    <div class="q">
+      <p class="qt"><span class="no">4</span><span class="tag t-judge">判断</span>固定资本消耗属于非金融投资的组成部分。（　）</p>
+      <details><summary>点开看答案与解析</summary><div class="dbody">
+        <div class="ans">答案：错误（×）</div>
+        <p><b>解析：</b>固定资本消耗（折旧）是资产价值因磨损、老化而减少的<b>成本</b>，不是交易行为，不属于非金融投资。资本形成"总额"扣除固定资本消耗才得到"净额"，但固定资本消耗本身不是投资流量。</p>
+      </div></details>
+    </div>
+
+    <div class="q">
+      <p class="qt"><span class="no">5</span><span class="tag t-judge">判断</span>只要发生金融资产内部之间的转换，净金融投资一定不变。（　）</p>
+      <details><summary>点开看答案与解析</summary><div class="dbody">
+        <div class="ans">答案：正确（√）</div>
+        <p><b>解析：</b>净金融投资 = 金融资产净获得 − 金融负债净增加。金融资产<b>内部</b>之间的转换（如存款转股票、现金转存款）只是金融资产结构变化，一项减少、另一项等额增加，金融负债不变，所以净金融投资总额不变。说法正确。</p>
+        <p class="small">注意区分：如果是金融资产与金融负债之间的转换（如借款去存款），则不影响；关键是资产与负债两端的变化。判断题按"资产内部转换→总额不变"理解即可。</p>
+      </div></details>
+    </div>
+
+    <h4>五、简答题</h4>
+
+    <div class="q">
+      <p class="qt"><span class="no">1</span><span class="tag t-short">简答</span>什么叫非金融投资？它的核算范围包括哪些内容？</p>
+      <details><summary>点开看参考答案与答题要点</summary><div class="dbody">
+        <p><b>概念：</b>非金融投资是指机构单位通过交易（购买、出售、转移、自行生产等）<b>获得或处置非金融资产</b>的流量，反映非金融资产的净获得情况。</p>
+        <p><b>核算范围：</b></p>
+        <ol>
+          <li><b>固定资本形成</b>：住宅、建筑物和构筑物、机器设备、知识产权产品等的获得；</li>
+          <li><b>存货变动</b>：原材料、在制品、制成品、转售货物的净增加；</li>
+          <li><b>贵重物品净获得</b>：贵金属、宝石、古董等；</li>
+          <li><b>非生产资产的净交易</b>：土地、矿藏、无形资产（专利、商誉等）的净获得。</li>
+        </ol>
+        <p>注意：非金融投资<b>不包括</b>固定资本消耗（不是交易），也不包括出租资产（是服务交易）。</p>
+        <div class="kbox k-amber" style="margin-top:8px"><b>答题拿分点：</b>①点明"通过交易获得/处置非金融资产"；②列出固定资本形成、存货变动、贵重物品、非生产资产净交易四大块；③说明不含折旧和出租。</div>
+      </div></details>
+    </div>
+
+    <div class="q">
+      <p class="qt"><span class="no">2</span><span class="tag t-short">简答</span>非金融交易与金融交易的区别是什么？</p>
+      <details><summary>点开看参考答案与答题要点</summary><div class="dbody">
+        <table>
+          <tr><th>比较方面</th><th>非金融交易（实物交易）</th><th>金融交易</th></tr>
+          <tr><td>交易对象</td><td>货物、服务、非金融资产</td><td>金融资产和金融负债</td></tr>
+          <tr><td>反映内容</td><td>实际资源的生产、分配、消费、积累</td><td>资金的融通、债权债务关系的产生与清偿</td></tr>
+          <tr><td>涉及环节</td><td>生产、收入分配、消费、非金融投资</td><td>金融工具的交易</td></tr>
+          <tr><td>记录原则</td><td>按货物服务交易和转移记录</td><td>只记录实际交易引起的资产负债变化，不含价格变动的持有损益</td></tr>
+          <tr><td>平衡项</td><td>净金融投资（资金余缺）</td><td>净金融投资（与非金融交易一致）</td></tr>
+        </table>
+        <p><b>联系：</b>两者通过"净金融投资"衔接——非金融交易的结果（资金余缺）要通过金融交易来实现融通，二者是同一资金运动过程的两个方面。</p>
+      </div></details>
+    </div>
+
+    <h4>六、核算业务题</h4>
+
+    <div class="q">
+      <p class="qt"><span class="no">1</span><span class="tag t-calc">核算题</span>某地区住户部门增加值 4500 亿元，来自其他部门的劳动者报酬收入 2800 亿元，应收财产收入 1200 亿元，应付财产收入 700 亿元，经常转移收入 20 亿元；生产税净额 225 亿元，经常转移支出 9 亿元。此外总储蓄 2500 亿元，固定资本消耗 480 亿元，资本转移净额 28 亿元，资本形成总额 1200 亿元。要求：（1）计算原始总收入、可支配总收入、最终消费和净金融投资；（2）编制相关经济流量账户。</p>
+      <details><summary>点开看完整解题过程</summary><div class="dbody">
+        <div class="kbox k-blue"><b>思路：</b>沿着账户链条一步步往下走：收入形成账户（求营业盈余）→ 原始收入分配账户（求原始收入）→ 收入再分配账户（求可支配收入）→ 收入使用账户（求消费与储蓄）→ 资本账户（求净金融投资）。每一步都用"来源=使用"平衡。</div>
+
+        <p><b>① 收入形成账户 → 求营业盈余</b></p>
+        <div class="formula">营业盈余 = 增加值 − 劳动者报酬 − 生产税净额 = 4500 − (本部门支付的劳动者报酬) − 225</div>
+        <p class="small">住户部门的生产增加值中，自营职业者的劳动投入不单列劳动者报酬（视为混合收入并入营业盈余），故本部门内部劳动者报酬支出按 0 处理，题目给的 2800 是"来自其他部门"的劳动者报酬收入，记入原始收入分配账户。</p>
+        <div class="formula">营业盈余 = 4500 − 225 = <b>4275（亿元）</b></div>
+
+        <p><b>② 原始收入分配账户 → 求原始总收入</b></p>
+        <div class="formula">原始总收入 = 营业盈余 + 劳动者报酬收入 + 财产收入净额<br>
+        = 4275 + 2800 + (1200 − 700) = 4275 + 2800 + 500 = <b>7575（亿元）</b></div>
+
+        <p><b>③ 收入再分配账户 → 求可支配总收入</b></p>
+        <div class="formula">可支配总收入 = 原始总收入 + 经常转移收入 − 经常转移支出<br>
+        = 7575 + 20 − 9 = <b>7586（亿元）</b></div>
+
+        <p><b>④ 收入使用账户 → 求最终消费</b></p>
+        <div class="formula">最终消费 = 可支配总收入 − 总储蓄 = 7586 − 2500 = <b>5086（亿元）</b></div>
+
+        <p><b>⑤ 资本账户 → 求净金融投资</b></p>
+        <div class="formula">净金融投资 = 总储蓄 + 资本转移净额 − 资本形成总额<br>
+        = 2500 + 28 − 1200 = <b>1328（亿元）</b></div>
+        <p class="small">注：固定资本消耗 480 亿元是干扰项，用于计算"净"口径（净储蓄 2500−480=2020，净资本形成 1200−480=720，净金融投资仍是 2020+28−720=1328），结果一致。</p>
+
+        <p><b>⑥ 编制经济流量账户（汇总）</b></p>
+        <table>
+          <tr><th>账户</th><th>使用（支出/资产）</th><th>来源（收入/负债）</th></tr>
+          <tr><td>收入形成账户</td><td>生产税净额 225；营业盈余 4275（平衡项）</td><td>增加值 4500</td></tr>
+          <tr><td>原始收入分配账户</td><td>财产支出 700；原始总收入 7575（平衡项）</td><td>营业盈余 4275；劳动者报酬 2800；财产收入 1200</td></tr>
+          <tr><td>收入再分配账户</td><td>经常转移支出 9；可支配总收入 7586（平衡项）</td><td>原始总收入 7575；经常转移收入 20</td></tr>
+          <tr><td>收入使用账户</td><td>最终消费 5086；总储蓄 2500（平衡项）</td><td>可支配总收入 7586</td></tr>
+          <tr><td>资本账户</td><td>资本形成总额 1200；净金融投资 1328（平衡项）</td><td>总储蓄 2500；资本转移净额 28</td></tr>
+        </table>
+        <div class="kbox k-green"><b>复核：</b>每个账户的来源合计都等于使用合计（如收入使用账户 7586 = 5086+2500 ✓；资本账户 2500+28=2528 = 1200+1328 ✓），账户编制正确。</div>
+      </div></details>
+    </div>
+
+    <div class="q">
+      <p class="qt"><span class="no">2</span><span class="tag t-calc">核算题·重点</span>下面是 2004 年不完整的我国资金流量表（非金融交易，单位：亿元），要求：（1）计算表中 8 个空缺数值（写出详细过程）；（2）计算该年度的国内生产总值和国民总收入。</p>
+      <details><summary>点开看完整解题过程（含还原后的数据表）</summary><div class="dbody">
+        <div class="kbox k-amber"><b>先讲方法：</b>这类"填表题"的解法就三招——① <b>横向加总</b>（同一行各部门"使用"之和 = 对应部门"来源"，如各部门缴纳的生产税净额之和 = 政府来源的生产税净额）；② <b>账户平衡</b>（每个部门：初次分配总收入 = 来源合计 − 使用合计）；③ <b>逐账户递推</b>（可支配收入→总储蓄→净金融投资）。</div>
+
+        <p><b>第一步：还原表格，标注空缺位置</b>（使用=U，来源=S；空缺用 (1)~(8) 标出）</p>
+        <table style="font-size:11.5px">
+          <tr><th>项目</th><th>企业U</th><th>企业S</th><th>金融U</th><th>金融S</th><th>政府U</th><th>政府S</th><th>住户U</th><th>住户S</th><th>国外U</th><th>国外S</th></tr>
+          <tr><td>净出口</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>-4079.1</td></tr>
+          <tr><td>增加值</td><td></td><td>93347.9</td><td></td><td>5393.0</td><td></td><td>16371.5</td><td></td><td>44765.9</td><td></td><td></td></tr>
+          <tr><td>劳动者报酬</td><td>34472.6</td><td></td><td>1957.4</td><td></td><td>10850.0</td><td></td><td>27919.4</td><td>75251.8</td><td>166.8</td><td>114.4</td></tr>
+          <tr><td>生产税净额</td><td>20267.9</td><td></td><td>779.1</td><td></td><td>224.9</td><td>23866.3</td><td>2594.4</td><td></td><td></td><td></td></tr>
+          <tr><td>财产收入</td><td>7169.9</td><td>4944.1</td><td>6568.4</td><td>6606.8</td><td>1299.9</td><td>602.1</td><td>1672.5</td><td>4214.1</td><td>1532.4</td><td>1876.0</td></tr>
+          <tr><td>初次分配总收入</td><td></td><td>(1)</td><td></td><td>2694.9</td><td></td><td>28465.1</td><td></td><td>(5)</td><td></td><td></td></tr>
+          <tr><td>经常转移</td><td>3001.6</td><td>305.6</td><td>1200.2</td><td>0.0</td><td>6216.9</td><td>10667.0</td><td>7619.2</td><td>8961.5</td><td>2011.8</td><td>115.6</td></tr>
+          <tr><td>可支配总收入</td><td></td><td>(2)</td><td></td><td>1494.7</td><td></td><td>32915.2</td><td></td><td>(6)</td><td></td><td></td></tr>
+          <tr><td>最终消费</td><td></td><td></td><td></td><td></td><td>23199.4</td><td></td><td>63833.5</td><td></td><td></td><td></td></tr>
+          <tr><td>总储蓄</td><td></td><td>(3)</td><td></td><td>1494.7</td><td></td><td>9715.8</td><td></td><td>(7)</td><td></td><td></td></tr>
+          <tr><td>资本转移</td><td></td><td>3804.1</td><td></td><td></td><td>3809.9</td><td></td><td></td><td></td><td></td><td>5.7</td></tr>
+          <tr><td>资本形成总额</td><td>47269.4</td><td></td><td>90.0</td><td></td><td>8226.0</td><td></td><td>13583.0</td><td></td><td></td><td></td></tr>
+          <tr><td>净金融投资</td><td>(4)</td><td></td><td>1404.7</td><td></td><td>-2320.1</td><td></td><td>(8)</td><td></td><td></td><td></td></tr>
+        </table>
+        <p class="small">表中已有的金融机构、政府数据（如 2694.9、1494.7、32915.2、9715.8 等）正好可以作为公式验证的"标尺"，先验证公式再套用求空缺，这是本题的技巧。</p>
+
+        <p><b>第二步：验证公式（用已知的金融机构部门）</b></p>
+        <div class="formula">初次分配总收入 = 增加值 + 财产收入(S) − 劳动者报酬(U) − 生产税净额(U) − 财产收入(U)<br>
+        金融机构：5393.0 + 6606.8 − 1957.4 − 779.1 − 6568.4 = <b>2694.9</b> ✓（与表中一致）</div>
+        <p>再用生产税净额行验证横向加总：企业U 20267.9 + 金融U 779.1 + 政府U 224.9 + 住户U 2594.4 = <b>23866.3</b> = 政府S ✓。公式正确，可以放心套用。</p>
+
+        <p><b>第三步：逐个求空缺</b></p>
+        <div class="kbox k-blue">
+          <p><b>(1) 企业初次分配总收入</b> = 93347.9 + 4944.1 − 34472.6 − 20267.9 − 7169.9 = <b>36381.6</b></p>
+          <p><b>(5) 住户初次分配总收入</b> = 44765.9 + 75251.8 + 4214.1 − 27919.4 − 2594.4 − 1672.5 = <b>92045.5</b></p>
+          <p><b>(2) 企业可支配总收入</b> = 初次分配总收入 (1) + 经常转移S − 经常转移U = 36381.6 + 305.6 − 3001.6 = <b>33685.6</b></p>
+          <p><b>(6) 住户可支配总收入</b> = 92045.5 + 8961.5 − 7619.2 = <b>93387.8</b></p>
+          <p><b>(3) 企业总储蓄</b> = 可支配总收入 − 最终消费 = 33685.6 − 0 = <b>33685.6</b>（企业部门无最终消费）</p>
+          <p><b>(7) 住户总储蓄</b> = 93387.8 − 63833.5 = <b>29554.3</b></p>
+          <p><b>(4) 企业净金融投资</b> = 总储蓄 + 资本转移S − 资本形成总额 = 33685.6 + 3804.1 − 47269.4 = <b>−9780.3</b></p>
+          <p><b>(8) 住户净金融投资</b> = 29554.3 − 13583.0 = <b>15971.3</b>（住户部门无资本转移）</p>
+        </div>
+
+        <p><b>第四步：求 GDP 与 GNI</b></p>
+        <div class="formula">GDP = 各部门增加值之和 = 93347.9 + 5393.0 + 16371.5 + 44765.9 = <b>159878.3 亿元</b><br><br>
+        来自国外的原始收入 = 劳动者报酬(国外U 166.8) + 财产收入(国外U 1532.4) = 1699.2<br>
+        付给国外的原始收入 = 劳动者报酬(国外S 114.4) + 财产收入(国外S 1876.0) = 1990.4<br>
+        GNI = GDP + 1699.2 − 1990.4 = 159878.3 − 291.2 = <b>159587.1 亿元</b></div>
+        <div class="kbox k-green"><b>复核：</b>国内各部门初次分配总收入之和 = 36381.6+2694.9+28465.1+92045.5 = <b>159587.1</b> = GNI ✓，完全吻合。GDP（159878.3 亿元）也与 2004 年实际数据一致，说明整张表填对了。</div>
+      </div></details>
+    </div>
+  </div>
+</div>
+
+<!-- ============ 第6章 ============ -->
+<div class="chapter" id="ch6">
+  <h2>第6章 资产负债核算</h2>
+
+  <div class="sec" id="ch6-map">
+    <h3>6.0 知识地图：一张图看懂本章</h3>
+    <p>第5章记的是"钱怎么流"（<b>流量</b>），第6章记的是"期末还剩什么家底"（<b>存量</b>）。核心就是一张<b>资产负债表</b>，以及"家底是怎么从期初变到期末的"。</p>
+    <div class="formula" style="text-align:center;line-height:2.2">
+      期初资产负债表 + 交易（积累）+ 资产物量其他变化 + 持有损益（重估价）= 期末资产负债表
+    </div>
+    <table>
+      <tr><th>板块</th><th>核心内容</th><th>考点关键词</th></tr>
+      <tr><td>① 资产界定与分类</td><td>经济资产定义与两条件；非金融资产（生产/非生产）、金融资产分类</td><td>所有权、经济价值、生产资产、非生产资产</td></tr>
+      <tr><td>② 存量核算</td><td>资产负债表结构、部门/地区/全国资产负债表、平衡关系</td><td>资产=负债+净值、国民财产</td></tr>
+      <tr><td>③ 动态核算</td><td>资产负债变动：交易、物量其他变化、持有损益</td><td>名义/中性/实际持有损益</td></tr>
+    </table>
+    <div class="kbox k-amber"><b>一句话记忆：</b>资产分"非金融/金融"两大类，非金融又分"生产/非生产"；表的核心是"资产 = 负债 + 资产负债差额（净值）"；资产的变化来自三条渠道——交易、物量其他变化、重估价（持有损益）。</div>
+  </div>
+
+  <div class="sec" id="ch6-base">
+    <h3>6.1 零基础知识点精讲</h3>
+
+    <h4>① 什么是经济资产？（判断"空气、海水、员工算不算资产"就靠它）</h4>
+    <div class="kbox k-blue">
+      经济资产必须同时满足<b>两个必要条件</b>：<br>
+      1️⃣ <b>所有权确定</b>：为某个机构单位所拥有或控制；<br>
+      2️⃣ <b>具有经济价值</b>：能为其所有者带来未来经济利益。
+    </div>
+    <table>
+      <tr><th>例子</th><th>是不是经济资产</th><th>原因</th></tr>
+      <tr><td>空气、海水</td><td class="warn">否</td><td>无明确产权、不能带来可控制的经济利益</td></tr>
+      <tr><td>员工（人力资源）</td><td class="warn">否</td><td>所有权不属于企业（SNA 不核算人力资源为资产）</td></tr>
+      <tr><td>已探明可开采的石油天然气</td><td>是</td><td>有权属、可带来收益</td></tr>
+      <tr><td>有煤矿但无成熟开采技术</td><td class="warn">否</td><td>目前不能带来经济利益</td></tr>
+      <tr><td>特别提款权（SDR）、商誉</td><td>是</td><td>金融资产 / 非生产资产</td></tr>
+    </table>
+
+    <h4>② 资产的分类</h4>
+    <div class="formula" style="line-height:1.9">
+      经济资产 = 非金融资产 + 金融资产<br>
+      &nbsp;&nbsp;非金融资产 = 生产资产（固定资产、存货、贵重物品）+ 非生产资产（自然资源、合约/租约/许可、商誉和营销资产）<br>
+      &nbsp;&nbsp;金融资产 = 货币黄金和 SDR、通货存款、债务证券、贷款、股权和投资基金份额、保险专门准备金、其他应收应付款
+    </div>
+    <div class="kbox k-purple">
+      <b>生产资产 vs 非生产资产</b>（单选常考）：<br>
+      生产资产——通过生产过程创造出来或被生产者持有的非金融资产，分<b>固定资产、存货、贵重物品</b>；例：公路、耕牛、机器、黄金（作为贵重物品）。<br>
+      非生产资产——不是通过生产过程形成的，分<b>自然资源、合约租约和许可、商誉和营销资产</b>；例：土地、矿藏、<b>商标所有权</b>、专利。
+    </div>
+
+    <h4>③ 资产负债表的基本平衡关系（本章计算核心）</h4>
+    <div class="formula">资产 = 负债 + 资产负债差额（即"净资产/资产净值"）<br>
+    资产净值 = 非金融资产 + 金融资产 − 负债</div>
+    <p>对一个部门：左边"使用"栏记资产，右边"来源"栏记负债和资产负债差额（净值），左右必相等。</p>
+    <div class="kbox k-green">
+      <b>国民经济总体的特殊平衡：</b>国内各部门的国内金融资产与负债相互抵消（我欠你、你欠我，加总归零），所以——<br>
+      <b>国民财产（国民财富）= 非金融资产总额 + 国外净金融资产</b><br>
+      其中 <b>国外净金融资产 = 对国外的金融资产 − 对国外的负债</b>。<br>
+      把国内各部门的资产净值加总，正好等于国民财产。
+    </div>
+
+    <h4>④ 资产负债变动：三大来源与持有损益</h4>
+    <p>期末资产之所以不同于期初，来自三类变化：</p>
+    <ol>
+      <li><b>交易</b>（积累账户）：非金融投资、金融交易等实际交易；</li>
+      <li><b>资产物量其他变化</b>：非生产资产的经济出现/消失、非培育生物资源自然生长、巨灾损失、<b>无偿没收</b>、分类与机构变化等；</li>
+      <li><b>持有损益（重估价）</b>：价格变动带来的资产价值变化，分——</li>
+    </ol>
+    <div class="formula">名义持有损益 = 中性持有损益 + 实际持有损益</div>
+    <table>
+      <tr><th>类型</th><th>含义</th></tr>
+      <tr><td>名义持有损益</td><td>按当期市场价格计算的资产持有价值变化（总）</td></tr>
+      <tr><td>中性持有损益</td><td>随一般物价水平变动的部分（保持实际购买力不变）</td></tr>
+      <tr><td>实际持有损益</td><td>扣除一般物价变动后，因资产相对价格变动产生的部分</td></tr>
+    </table>
+    <div class="kbox k-red"><b>易错：</b>"药价上涨导致库存药品价值增加"是<b>持有损益</b>，不是物量其他变化；"非法养殖动物被无偿没收"才是物量其他变化。</div>
+
+    <div class="kbox k-amber" style="margin-top:14px"><b>补充图解：期末资产为什么会变？——三大来源</b></div>
+    <svg viewBox="0 0 680 320" width="100%" role="img" aria-label="资产负债变动三大来源" style="display:block;margin:8px 0;background:#fff;border:1px solid var(--line);border-radius:10px">
+      <title>资产负债变动的三大来源</title>
+      <desc>期初资产负债表经过交易、资产物量其他变化、持有损益三项变化得到期末资产负债表，其中资产物量其他变化被重点标出。</desc>
+      <defs><marker id="avArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+      <text x="40" y="26" font-size="14" font-weight="500" fill="#633806">"物量"= 能数出来的数量；它和"价格"是两回事</text>
+      <rect x="250" y="38" width="180" height="40" rx="8" fill="#F1EFE8" stroke="#888780" stroke-width="0.5"/>
+      <text x="340" y="63" text-anchor="middle" font-size="13" fill="#444441">期初资产负债表</text>
+      <path d="M340 78 L340 96" fill="none" stroke="#888780" stroke-width="0.5"/><path d="M130 96 L550 96" fill="none" stroke="#888780" stroke-width="0.5"/>
+      <path d="M130 96 L130 112" fill="none" stroke="#888780" stroke-width="1.5" marker-end="url(#avArrow)"/><path d="M340 96 L340 112" fill="none" stroke="#888780" stroke-width="1.5" marker-end="url(#avArrow)"/><path d="M550 96 L550 112" fill="none" stroke="#888780" stroke-width="1.5" marker-end="url(#avArrow)"/>
+      <g font-size="12.5">
+        <rect x="40" y="114" width="180" height="104" rx="10" fill="#F1EFE8" stroke="#888780" stroke-width="0.5"/>
+        <text x="130" y="136" text-anchor="middle" font-weight="500" fill="#444441">交易（积累账户）</text><text x="130" y="158" text-anchor="middle" fill="#5F5E5A">真实买卖、投资</text><text x="130" y="177" text-anchor="middle" fill="#5F5E5A">有对价的交换</text><text x="130" y="199" text-anchor="middle" fill="#5F5E5A">→ 数量变了</text>
+        <rect x="250" y="114" width="180" height="104" rx="10" fill="#FAEEDA" stroke="#BA7517" stroke-width="0.5"/>
+        <text x="340" y="134" text-anchor="middle" font-weight="500" fill="#633806">资产物量其他变化</text><text x="340" y="155" text-anchor="middle" fill="#854F0B">无交易、非价格</text><text x="340" y="173" text-anchor="middle" fill="#854F0B">自然生长·发现·巨灾</text><text x="340" y="191" text-anchor="middle" fill="#854F0B">没收·重分类</text><text x="340" y="209" text-anchor="middle" fill="#854F0B">→ 数量变了</text>
+        <rect x="460" y="114" width="180" height="104" rx="10" fill="#F1EFE8" stroke="#888780" stroke-width="0.5"/>
+        <text x="550" y="136" text-anchor="middle" font-weight="500" fill="#444441">持有损益（重估价）</text><text x="550" y="158" text-anchor="middle" fill="#5F5E5A">价格变动引起</text><text x="550" y="177" text-anchor="middle" fill="#5F5E5A">名义=中性+实际</text><text x="550" y="199" text-anchor="middle" fill="#5F5E5A">→ 价格变了</text>
+      </g>
+      <path d="M130 218 L130 244" fill="none" stroke="#888780" stroke-width="0.5"/><path d="M340 218 L340 244" fill="none" stroke="#888780" stroke-width="0.5"/><path d="M550 218 L550 244" fill="none" stroke="#888780" stroke-width="0.5"/><path d="M130 244 L550 244" fill="none" stroke="#888780" stroke-width="0.5"/>
+      <path d="M340 244 L340 256" fill="none" stroke="#888780" stroke-width="1.5" marker-end="url(#avArrow)"/>
+      <rect x="250" y="258" width="180" height="40" rx="8" fill="#F1EFE8" stroke="#888780" stroke-width="0.5"/>
+      <text x="340" y="283" text-anchor="middle" font-size="13" fill="#444441">期末资产负债表</text>
+      <text x="40" y="313" font-size="12" fill="#5a6472">期末 = 期初 + 交易 + 资产物量其他变化 + 持有损益</text>
+    </svg>
+    <div class="kbox k-green"><b>三步判断法：</b>①有买卖/付钱吗？有→<b>交易</b>；②数量没变、只是价格涨跌？→<b>持有损益</b>；③既没交易也不是价格，东西本身多了/少了/没了？→<b>资产物量其他变化</b>（天灾、发现、没收、自然生长、重分类全归它）。例：药价上涨增值=持有损益；药品过期报废=物量其他变化；买卖股票=交易，股价涨跌=持有损益。</div>
+
+    <h4>⑤ 金融资产负债的一个特例</h4>
+    <p><b>并非所有金融资产都有对应的负债</b>——<b>货币黄金和特别提款权（SDR）</b>是金融资产，但没有对应的金融负债。判断题常考。</p>
+  </div>
+
+  <div class="sec" id="ch6-hw">
+    <h3>6.2 第6章作业 逐题精讲</h3>
+
+    <h4>一、单项选择题</h4>
+
+    <div class="q">
+      <p class="qt"><span class="no">1</span><span class="tag t-choose">单选</span>某生产氧气的企业厂长声称资产过亿：海水 2500 万、空气 2500 万、设备厂房 2500 万、员工价值 2500 万、流动资产 2500 万。根据资产定义，其经济资产价值应为（　）<br>
+      A、12500 万元　B、7500 万元　C、5000 万元　D、2500 万元</p>
+      <details><summary>点开看答案与解析</summary><div class="dbody">
+        <div class="ans">答案：C（5000 万元）</div>
+        <p><b>考点：</b>经济资产的两个条件。</p>
+        <p><b>解析：</b>逐项判断：海水、空气——无明确产权，不是资产；员工——人力资源不是经济资产；<b>设备厂房（2500 万）和流动资产（2500 万）</b>权属明确、能带来经济利益，是经济资产。合计 2500 + 2500 = 5000 万元，选 C。</p>
+        <span class="kp">经济资产</span>
+      </div></details>
+    </div>
+
+    <div class="q">
+      <p class="qt"><span class="no">2</span><span class="tag t-choose">单选</span>关于持有损益，下列说法中正确的是（　）<br>
+      A、名义持有损益 = 实际持有损益 + 中性持有损益<br>
+      B、实际持有损益 = 名义持有损益 + 中性持有损益<br>
+      C、中性持有损益 = 名义持有损益 × 实际持有损益<br>
+      D、名义持有损益 = 实际持有损益 × 中性持有损益</p>
+      <details><summary>点开看答案与解析</summary><div class="dbody">
+        <div class="ans">答案：A</div>
+        <p><b>考点：</b>三种持有损益的关系。</p>
+        <p><b>解析：</b>名义持有损益是总量，可分解为两部分：随一般物价水平变动的<b>中性持有损益</b> + 因相对价格变动的<b>实际持有损益</b>。即 <b>名义 = 中性 + 实际</b>。B 移项方向错，C、D 乘法关系错。选 A。</p>
+        <div class="formula">名义持有损益 = 中性持有损益 + 实际持有损益</div>
+      </div></details>
+    </div>
+
+    <div class="q">
+      <p class="qt"><span class="no">3</span><span class="tag t-choose">单选</span>下列中，属于资产物量其他变化核算范围的是（　）<br>
+      A、药价上涨导致库存中囤积的药品价值增加<br>
+      B、个人上缴的物业管理费<br>
+      C、某学生用兼职收入购买股票<br>
+      D、非法养殖野鸡等动物被林业派出所无偿没收</p>
+      <details><summary>点开看答案与解析</summary><div class="dbody">
+        <div class="ans">答案：D</div>
+        <p><b>考点：</b>资产物量其他变化 vs 持有损益 vs 交易。</p>
+        <p><b>解析：</b>A 药价上涨是价格变动 → <b>持有损益</b>；B 物业管理费是服务消费支出；C 买股票是<b>金融交易</b>；D 无偿没收使资产所有权非交易性转移 → <b>资产物量其他变化</b>。选 D。</p>
+        <span class="kp">资产物量其他变化</span>
+      </div></details>
+    </div>
+
+    <div class="q">
+      <p class="qt"><span class="no">4</span><span class="tag t-choose">单选</span>下列各项资产中，属于非生产资产的是（　）<br>
+      A、黄金　B、耕牛　C、商标所有权　D、公路</p>
+      <details><summary>点开看答案与解析</summary><div class="dbody">
+        <div class="ans">答案：C</div>
+        <p><b>考点：</b>生产资产 / 非生产资产的区分。</p>
+        <p><b>解析：</b><b>商标所有权</b>属于"商誉和营销资产"，是<b>非生产资产</b>（通过法律/合同程序获得，不是生产过程创造的）。黄金（贵重物品）、耕牛（生物资源，属存货/固定资产）、公路（建筑物构筑物，属固定资产）都是<b>生产资产</b>。选 C。</p>
+      </div></details>
+    </div>
+
+    <div class="q">
+      <p class="qt"><span class="no">5</span><span class="tag t-choose">单选</span>按照非金融资产产生的情况，可将其分类为（　）<br>
+      A、有形资产和无形资产　B、生产资产和非生产资产<br>
+      C、固定资产和流动资产　D、固定资产、存货和贵重物品</p>
+      <details><summary>点开看答案与解析</summary><div class="dbody">
+        <div class="ans">答案：B</div>
+        <p><b>考点：</b>非金融资产的分类标准。</p>
+        <p><b>解析：</b>按"<b>产生情况</b>"（怎么来的）分：生产资产 vs 非生产资产。A 是按有形性分，D 是生产资产内部的细分，C 不是标准分类。注意题干关键词"产生的情况"，对应 B。</p>
+      </div></details>
+    </div>
+
+    <h4>二、多项选择题</h4>
+
+    <div class="q">
+      <p class="qt"><span class="no">1</span><span class="tag t-multi">多选</span>下列中，属于经济资产的是（　）<br>
+      A、大兴安岭的新鲜空气　B、已探明的可开采的石油和天然气<br>
+      C、某地区有煤矿，但预期尚没有成熟的技术加以开采<br>
+      D、中国在国际货币基金组织的特别提款权　E、购买的企业商誉</p>
+      <details><summary>点开看答案与解析</summary><div class="dbody">
+        <div class="ans">答案：B、D、E</div>
+        <p><b>考点：</b>经济资产两条件的应用。</p>
+        <p><b>解析：</b>B 已探明可开采油气——有权属、可带来收益 ✓；D 特别提款权——金融资产 ✓；E 企业商誉——非生产资产 ✓。排除：A 新鲜空气无产权，不是资产；C 煤矿无成熟技术开采，目前无法带来经济利益，不是资产。</p>
+      </div></details>
+    </div>
+
+    <div class="q">
+      <p class="qt"><span class="no">2</span><span class="tag t-multi">多选</span>资产其他物量变化包括（　）<br>
+      A、非生产资产的经济出现　B、非培育生物资源的自然生长<br>
+      C、非生产资产的经济消失　D、巨灾损失和无偿没收<br>
+      E、分类和机构变化</p>
+      <details><summary>点开看答案与解析</summary><div class="dbody">
+        <div class="ans">答案：A、B、C、D、E（全选）</div>
+        <p><b>考点：</b>资产物量其他变化的内容。</p>
+        <p><b>解析：</b>资产物量其他变化记录除交易和持有损益以外，由各种事件引起的资产数量变化，包括：非生产资产的经济出现（A）与经济消失（C）、非培育生物资源自然生长（B）、巨灾损失和无偿没收（D）、资产重新分类和机构部门变化（E）。全选。</p>
+      </div></details>
+    </div>
+
+    <div class="q">
+      <p class="qt"><span class="no">3</span><span class="tag t-multi">多选</span>资产负债表按核算的范围划分为（　）<br>
+      A、机构部门资产负债表　B、地区资产负债表　C、全国资产负债表<br>
+      D、期初资产负债表　E、期末资产负债表</p>
+      <details><summary>点开看答案与解析</summary><div class="dbody">
+        <div class="ans">答案：A、B、C</div>
+        <p><b>考点：</b>资产负债表的分类标准。</p>
+        <p><b>解析：</b>按<b>核算范围</b>分：机构部门资产负债表、地区资产负债表、全国资产负债表（A、B、C）。D、E 是按<b>核算时点</b>（期初/期末）划分的，不符合"范围"这个标准，排除。</p>
+        <div class="kbox k-blue" style="margin-top:8px"><b>技巧：</b>多选题常在分类标准上做文章——看清题干问的是"范围"还是"时点"，按标准对号入座。</div>
+      </div></details>
+    </div>
+
+    <div class="q">
+      <p class="qt"><span class="no">4</span><span class="tag t-multi">多选</span>国民资产负债存量核算包括（　）<br>
+      A、有形资产负债核算　B、金融资产负债核算　C、其他资产负债核算<br>
+      D、资产负债变动核算　E、期初期末资产负债表</p>
+      <details><summary>点开看答案与解析</summary><div class="dbody">
+        <div class="ans">答案：A、B、C</div>
+        <p><b>考点：</b>存量核算的构成。</p>
+        <p><b>解析：</b>国民资产负债<b>存量</b>核算包括：有形资产负债核算（A，非金融资产中的有形部分）、金融资产负债核算（B）、其他资产负债核算（C，如无形资产、非生产资产）。D 资产负债变动核算属于<b>动态核算</b>，E 是存量核算的表格形式而非"内容"，都不选。</p>
+      </div></details>
+    </div>
+
+    <h4>三、填空题</h4>
+
+    <div class="q">
+      <p class="qt"><span class="no">1</span><span class="tag t-fill">填空</span>从资产负债平衡关系看，国民财产 = ________ 减去 ________ 的余值。</p>
+      <details><summary>点开看答案与解析</summary><div class="dbody">
+        <div class="ans">答案：（国内各部门的）资产净值之和 = 非金融资产 + 国内金融资产 + 国外金融资产 − 国内负债 − 国外负债；即"资产"减"负债"的余值</div>
+        <p><b>解析：</b>从平衡关系看，国民财产就是全部资产减去全部负债后的净值（余值）。由于国内金融资产与负债相互抵消，它又等于<b>非金融资产 + 国外净金融资产</b>。</p>
+      </div></details>
+    </div>
+
+    <div class="q">
+      <p class="qt"><span class="no">2</span><span class="tag t-fill">填空</span>国外净金融资产是 ________ 减去 ________。</p>
+      <details><summary>点开看答案与解析</summary><div class="dbody">
+        <div class="ans">答案：对国外的金融资产；对国外的负债</div>
+        <p><b>解析：</b>国外净金融资产 = 本国持有的对国外金融资产 − 本国对国外的金融负债。它反映本国对外部的净债权（正）或净债务（负）。</p>
+      </div></details>
+    </div>
+
+    <div class="q">
+      <p class="qt"><span class="no">3</span><span class="tag t-fill">填空</span>资产净值 = 非金融资产 + ________ − ________。</p>
+      <details><summary>点开看答案与解析</summary><div class="dbody">
+        <div class="ans">答案：金融资产（国内+国外）；负债（国内+国外）</div>
+        <p><b>解析：</b>这是资产负债平衡的核心公式：净值 = 非金融资产 + 金融资产 − 负债。对单个部门、整个国家都成立。</p>
+      </div></details>
+    </div>
+
+    <div class="q">
+      <p class="qt"><span class="no">4</span><span class="tag t-fill">填空</span>按照经济资产的一级分类，经济资产分为 ________ 和 ________。</p>
+      <details><summary>点开看答案与解析</summary><div class="dbody">
+        <div class="ans">答案：非金融资产；金融资产</div>
+        <p><b>解析：</b>经济资产一级分类就是这两大类：非金融资产（生产资产+非生产资产）和金融资产。</p>
+      </div></details>
+    </div>
+
+    <h4>四、判断题</h4>
+
+    <div class="q">
+      <p class="qt"><span class="no">1</span><span class="tag t-judge">判断</span>鱼是一种宝贵的资源，但由于其自身较强的流动性，尤其在两国交界的水域内无法确定产权，所以国民经济核算中不把这部分资源作为经济资产看待。（　）</p>
+      <details><summary>点开看答案与解析</summary><div class="dbody">
+        <div class="ans">答案：正确（√）</div>
+        <p><b>解析：</b>经济资产要求所有权确定。产权无法确定的Resources（如公海游动的鱼群）不能满足这一条件，因此不作为经济资产核算。说法正确。（注意：已明确权属的养殖鱼、捕捞配额则是资产。）</p>
+      </div></details>
+    </div>
+
+    <div class="q">
+      <p class="qt"><span class="no">2</span><span class="tag t-judge">判断</span>中国目前主要采用历史成本价格编制国民资产负债表，因而国民资产负债表是各企业资产负债表的加总。（　）</p>
+      <details><summary>点开看答案与解析</summary><div class="dbody">
+        <div class="ans">答案：错误（×）</div>
+        <p><b>解析：</b>两处错误：① 中国国民资产负债表采用多种估价方法（历史成本、重置成本、市场价格等），并非主要用历史成本；② 国民资产负债表<b>不是</b>各企业资产负债表的简单加总——它按机构部门、经济资产分类重新组织，还要剔除部门内部重复、补充非企业部门资产、按统一估价调整。</p>
+      </div></details>
+    </div>
+
+    <div class="q">
+      <p class="qt"><span class="no">3</span><span class="tag t-judge">判断</span>按照 SNA-2008 的规定，通过生产过程之外的方式形成的非金融资产，仍然属于生产资产的范畴。（　）</p>
+      <details><summary>点开看答案与解析</summary><div class="dbody">
+        <div class="ans">答案：错误（×）</div>
+        <p><b>解析：</b>正好说反了。通过<b>生产过程之外</b>的方式形成的非金融资产（如土地、矿藏、合约、商誉），属于<b>非生产资产</b>；只有由生产过程创造的才是生产资产。</p>
+      </div></details>
+    </div>
+
+    <div class="q">
+      <p class="qt"><span class="no">4</span><span class="tag t-judge">判断</span>任何形式的金融资产，都有相应的金融负债相对应。（　）</p>
+      <details><summary>点开看答案与解析</summary><div class="dbody">
+        <div class="ans">答案：错误（×）</div>
+        <p><b>解析：</b>存在例外——<b>货币黄金和特别提款权（SDR）</b>是金融资产，但没有任何机构单位对应的负债。所以说"任何形式都有对应负债"是错误的。这是本节最重要的特例。</p>
+        <span class="kp">货币黄金</span><span class="kp">SDR</span>
+      </div></details>
+    </div>
+
+    <div class="q">
+      <p class="qt"><span class="no">5</span><span class="tag t-judge">判断</span>如果将国内各机构部门的资产净值加总，即可得到一个经济总体的国民财产或称国民财富。（　）</p>
+      <details><summary>点开看答案与解析</summary><div class="dbody">
+        <div class="ans">答案：正确（√）</div>
+        <p><b>解析：</b>国内各部门资产净值加总时，国内金融资产与负债在部门间相互抵消，剩下的就是非金融资产总额加国外净金融资产，正好等于国民财产（国民财富）。说法正确。</p>
+        <div class="formula">Σ部门净值 = Σ非金融资产 + (Σ国内金融资产 − Σ国内负债) + 国外净金融资产 = 非金融资产 + 国外净金融资产 = 国民财产 ✓</div>
+      </div></details>
+    </div>
+
+    <h4>五、简答题</h4>
+
+    <div class="q">
+      <p class="qt"><span class="no">1</span><span class="tag t-short">简答</span>什么是生产资产，它有哪些分类？</p>
+      <details><summary>点开看参考答案与答题要点</summary><div class="dbody">
+        <p><b>概念：</b>生产资产是指由生产过程创造出来的非金融资产；也包括虽不是直接生产出来、但被生产者作为生产手段持有、并在生产中反复或长期使用的资产（如培育性生物资源）。</p>
+        <p><b>分类：</b></p>
+        <ol>
+          <li><b>固定资产</b>：住宅、建筑物和构筑物、机器设备、培育性生物资源、知识产权产品（如研发、计算机软件）等，在生产中长期使用；</li>
+          <li><b>存货</b>：原材料、在制品、制成品、转售货物等，在生产或销售过程中周转；</li>
+          <li><b>贵重物品</b>：贵金属、宝石、古董等，主要作为价值储藏手段持有。</li>
+        </ol>
+        <div class="kbox k-amber" style="margin-top:8px"><b>答题拿分点：</b>①点出"生产过程创造"这一本质；②固定资产、存货、贵重物品三大类写全并各举例；③可顺带对比：非生产资产（土地、矿藏、商誉）不是生产出来的。</div>
+      </div></details>
+    </div>
+
+    <div class="q">
+      <p class="qt"><span class="no">2</span><span class="tag t-short">简答</span>资产负债表中的主要平衡关系是什么？</p>
+      <details><summary>点开看参考答案与答题要点</summary><div class="dbody">
+        <ol>
+          <li><b>基本平衡式</b>：资产 = 负债 + 资产负债差额（资产净值）。资产净值 = 非金融资产 + 金融资产 − 负债；</li>
+          <li><b>部门间对应</b>：一个部门的金融资产往往对应另一个部门的负债，国内各部门金融资产与负债总量相等；</li>
+          <li><b>国民经济总体</b>：国内金融资产与负债相互抵消，国民财产 = 非金融资产总额 + 国外净金融资产 = 国内各部门资产净值之和；</li>
+          <li><b>动态平衡</b>：期末资产负债表 = 期初资产负债表 + 交易引起的变动 + 资产物量其他变化 + 持有损益（重估价）。</li>
+        </ol>
+        <div class="kbox k-amber" style="margin-top:8px"><b>答题拿分点：</b>①写出基本平衡式；②说明部门间金融资产/负债的对应与抵消；③给出国民财产公式；④写出期初到期末的动态平衡式。四点齐全基本满分。</div>
+      </div></details>
+    </div>
+
+    <h4>六、核算业务题</h4>
+
+    <div class="q">
+      <p class="qt"><span class="no">1</span><span class="tag t-calc">核算题</span>已知某国某年末资产负债表简表（单位：亿元）：住户、非金融企业、金融机构、政府四部门，项目含非金融资产、国内金融资产与负债、国外金融资产与负债、资产负债差额。数据如下（使用=资产，来源=负债）：<br>
+      非金融资产（使用）：住户 2222，非金融企业 3575，金融机构 435，政府 1598；<br>
+      国内金融资产与负债：住户 使用 1222 / 来源 117，非金融企业 使用 902，金融机构 使用 2162 / 来源 2387，政府 使用 279 / 来源 393；<br>
+      国外金融资产与负债：非金融企业 使用 85，金融机构 使用 262 / 来源 214，政府 使用 27 / 来源 26；<br>
+      资产负债差额（来源）：住户 3327，政府 1485。<br>
+      要求：（1）计算该国的非金融资产总额；（2）计算国外金融资产净额；（3）计算该国该年的国民财产。</p>
+      <details><summary>点开看完整解题过程</summary><div class="dbody">
+        <div class="kbox k-blue"><b>思路：</b>三个问题正好对应三个公式：非金融资产总额=各部门非金融资产相加；国外净金融资产=对国外金融资产−对国外负债；国民财产=非金融资产总额+国外净金融资产。</div>
+
+        <p><b>（1）非金融资产总额</b> = 各部门非金融资产之和</p>
+        <div class="formula">= 2222 + 3575 + 435 + 1598 = <b>6830（亿元）</b></div>
+
+        <p><b>（2）国外金融资产净额</b> = 对国外的金融资产（使用栏合计）− 对国外的负债（来源栏合计）</p>
+        <div class="formula">国外金融资产（使用）= 85（企业）+ 262（金融机构）+ 27（政府）= 374<br>
+        国外金融负债（来源）= 214（金融机构）+ 26（政府）= 240<br>
+        国外金融资产净额 = 374 − 240 = <b>134（亿元）</b></div>
+
+        <p><b>（3）国民财产</b> = 非金融资产总额 + 国外净金融资产</p>
+        <div class="formula">= 6830 + 134 = <b>6964（亿元）</b></div>
+
+        <div class="kbox k-green"><b>复核（用平衡关系验证）：</b>各部门净值应满足"净值 = 非金融资产 + 金融资产 − 负债"。<br>
+        住户：2222 + 1222 − 117 = 3327 ✓（与表中给出的 3327 一致）<br>
+        政府：1598 + 279 + 27 − 393 − 26 = 1485 ✓（与表中给出的 1485 一致）<br>
+        说明数据读取和计算方向正确。国内金融资产与负债在加总时相互抵消，各部门净值加总 = 6830 + 134 = 6964 = 国民财产 ✓。</div>
+      </div></details>
+    </div>
+  </div>
+</div>
+
+<!-- ============ 公式速查 ============ -->
+<div class="chapter" id="formula">
+  <h2>附1. 公式速查表（考前背这一页）</h2>
+  <table>
+    <tr><th>公式</th><th>说明 / 用途</th></tr>
+    <tr><td>增加值 = 劳动者报酬 + 生产税净额 + 固定资本消耗 + 营业盈余</td><td>收入形成账户，倒挤营业盈余</td></tr>
+    <tr><td>财产收入净额 = 财产收入 − 财产支出</td><td>原始收入分配账户</td></tr>
+    <tr><td>原始总收入 = 营业盈余（总）+ 财产收入净额</td><td>原始收入分配账户平衡项</td></tr>
+    <tr><td>原始净收入 = 原始总收入 − 固定资本消耗</td><td>净口径</td></tr>
+    <tr><td>可支配总收入 = 原始总收入 + 经常转移收入 − 经常转移支出</td><td>收入再分配账户平衡项</td></tr>
+    <tr><td>总储蓄 = 可支配总收入 − 最终消费</td><td>收入使用账户平衡项</td></tr>
+    <tr><td class="hl">净金融投资 = 总储蓄 + 资本转移净额 − 资本形成总额 − 其他非金融资产净获得</td><td>资本账户核心公式，填表题必用</td></tr>
+    <tr><td>GDP = 各部门增加值之和</td><td>生产法总量</td></tr>
+    <tr><td class="hl">GNI = GDP + 来自国外的原始收入 − 付给国外的原始收入</td><td>初次分配总量</td></tr>
+    <tr><td>GNDI = GNI + 来自国外的经常转移净额</td><td>再分配总量</td></tr>
+    <tr><td>初次分配总收入 = 增加值 + 财产收入(S) + 劳动者报酬(S) − 劳动者报酬(U) − 生产税净额(U) − 财产收入(U)</td><td>资金流量表逐部门计算（S=来源，U=使用）</td></tr>
+    <tr><td>资产净值 = 非金融资产 + 金融资产 − 负债</td><td>资产负债表基本平衡</td></tr>
+    <tr><td class="hl">国民财产 = 非金融资产总额 + 国外净金融资产 = 各部门资产净值之和</td><td>国民经济总体平衡</td></tr>
+    <tr><td>国外净金融资产 = 对国外金融资产 − 对国外负债</td><td>对外净债权/债务</td></tr>
+    <tr><td class="hl">名义持有损益 = 中性持有损益 + 实际持有损益</td><td>重估价账户</td></tr>
+    <tr><td>期末资产负债表 = 期初 + 交易 + 物量其他变化 + 持有损益</td><td>存量动态平衡</td></tr>
+  </table>
+  <div class="kbox k-purple">
+    <b>账户平衡验算法：</b>任何账户都满足"来源合计 = 使用合计"。做完计算题后，把两边加总对一下，相等才说明正确——这是最可靠的自查手段。
+  </div>
+</div>
+
+<!-- ============ 易错点 ============ -->
+<div class="chapter" id="trap">
+  <h2>附2. 高频易错点清单</h2>
+  <table>
+    <tr><th>#</th><th>易错点</th><th>正确理解</th></tr>
+    <tr><td>1</td><td>收入再分配起点/结果混淆</td><td>起点=增加值；初次分配结果=GNI；再分配结果=GNDI</td></tr>
+    <tr><td>2</td><td>"与生产直接联系的账户"误选生产账户</td><td>标准答案：<b>收入形成账户</b></td></tr>
+    <tr><td>3</td><td>财产收入让渡"所有权"</td><td>错！让渡的是<b>使用权</b></td></tr>
+    <tr><td>4</td><td>生产税 vs 收入税财产税</td><td>生产税：营业税、增值税、固定资产使用税、附加费；所得税、遗产税是经常转移</td></tr>
+    <tr><td>5</td><td>困难补助 vs 救济</td><td>单位发给员工的困难补助=劳动者报酬；救济=经常转移</td></tr>
+    <tr><td>6</td><td>消费 vs 中间消耗</td><td>面包厂用的面粉=中间消耗；住户吃的面粉=消费；工作服≠消费</td></tr>
+    <tr><td>7</td><td>核算"储蓄" = 储蓄存款</td><td>错！储蓄是流量（收入−消费），储蓄存款是金融资产存量</td></tr>
+    <tr><td>8</td><td>资金流量表使用/来源记反</td><td><b>使用=支出，来源=收入</b>（务必记牢）</td></tr>
+    <tr><td>9</td><td>股价下跌算金融交易</td><td>错！是持有损益（重估价），不是交易</td></tr>
+    <tr><td>10</td><td>保险准备金是保险公司的资产</td><td>错！是<b>投保人</b>的资产、保险公司的负债</td></tr>
+    <tr><td>11</td><td>所有金融资产都有对应负债</td><td>错！货币黄金和 SDR 没有对应负债</td></tr>
+    <tr><td>12</td><td>非金融投资 = 资本形成</td><td>不完全等同，还包括非生产资产净交易；不含折旧、不含出租</td></tr>
+    <tr><td>13</td><td>空气、海水、员工算资产</td><td>错！要满足产权明确 + 带来经济利益两条件</td></tr>
+    <tr><td>14</td><td>商标/专利是生产资产</td><td>错！属非生产资产（商誉和营销资产、许可）；公路、耕牛、黄金才是生产资产</td></tr>
+    <tr><td>15</td><td>名义持有损益分解方向写反</td><td>名义 = 中性 + 实际</td></tr>
+    <tr><td>16</td><td>资产负债表是企业表的加总</td><td>错！按机构部门重组、统一估价、剔除重复，不是简单加总</td></tr>
+    <tr><td>17</td><td>生产资产/非生产资产分类标准</td><td>按"产生情况"分：生产资产 vs 非生产资产；按"有形性"分：有形 vs 无形</td></tr>
+  </table>
+  <div class="kbox k-green">
+    <b>最后一招：</b>遇到"是不是资产/是不是交易/属于哪类"的判断，一律回到<b>定义</b>去卡——经济资产两条件、金融交易的定义、生产资产的定义。定义卡住了，答案就不会跑偏。
+  </div>
+</div>
+
+<div class="footer">国民经济统计学 第5—6章复习讲义 · 答案默认折叠，建议先自测</div>
+
+</div><!-- /wrap -->
+
+<!-- ===== 刷题工具条 ===== -->
+<div class="quizbar" id="quizbar">
+  <div class="qb-panel" id="qbPanel">
+    <h4>🎯 刷题记录</h4>
+    <div class="qb-stats">
+      <div class="qb-stat"><div class="n" id="stDone">0</div><div class="l">本轮已作答</div></div>
+      <div class="qb-stat"><div class="n" id="stCorrect">0</div><div class="l">本轮答对</div></div>
+      <div class="qb-stat"><div class="n red" id="stTotalWrong">0</div><div class="l">累计答错次数</div></div>
+      <div class="qb-stat"><div class="n red" id="stMarked">0</div><div class="l">标记错题数</div></div>
+    </div>
+    <div class="qb-btns">
+      <button class="qb-btn primary" id="btnWrongBook">📕 错题本（按错误次数排序）</button>
+      <button class="qb-btn" id="btnExport">💾 导出进度（换设备时带走）</button>
+      <button class="qb-btn" id="btnImport">📥 导入进度（在新设备上恢复）</button>
+      <button class="qb-btn warn" id="btnClearRound">🔄 清零本轮（保留错题记忆，可再做一遍）</button>
+      <button class="qb-btn" id="btnClearAll">🗑️ 清空全部记录（含错题记忆）</button>
+    </div>
+    <input type="file" id="importFile" accept=".json,application/json" style="display:none">
+    <div class="qb-note">错题记忆存在本机浏览器里，关掉网页再打开也还在。<b>换电脑/换浏览器</b>时：先在这台"导出进度"存成文件，在新设备"导入进度"即可恢复。点"清零本轮"只清这一轮痕迹，错题记忆保留。</div>
+  </div>
+  <button class="qb-toggle" id="qbToggle" title="刷题记录">🎯</button>
+</div>
+
+<!-- ===== 错题本弹层 ===== -->
+<div class="qmodal" id="qmodal">
+  <div class="qmodal-box">
+    <div class="qmodal-head">
+      <h3>📕 我的错题本</h3>
+      <button class="x" id="qmodalClose">×</button>
+    </div>
+    <div class="qmodal-sub" id="qmodalSub">按累计答错次数从高到低排列，点条目跳到该题。答错越多越靠前，优先攻这些。</div>
+    <div class="qmodal-list" id="qmodalList"></div>
+  </div>
+</div>
+
+<div class="qtoast" id="qtoast"></div>
+
+<script>
+(function(){
+  "use strict";
+  var KEY="gdpQuiz_v1";
+  var store={};                 // localStorage 永久记忆：每题 {wrong:int, marked:bool}
+  try{ store=JSON.parse(localStorage.getItem(KEY)||"{}")||{}; }catch(e){ store={}; }
+  function save(){ try{ localStorage.setItem(KEY,JSON.stringify(store)); }catch(e){} }
+
+  var roundState={};            // 本轮作答痕迹（仅内存，刷新或清零即消失）
+  var roundDone=0, roundCorrect=0;
+
+  var toastTimer=null;
+  function toast(msg){
+    var t=document.getElementById("qtoast");
+    if(!t) return;
+    t.textContent=msg; t.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){ t.classList.remove("show"); },2200);
+  }
+
+  var qmap={};                  // qid -> info
+  var order=[];                 // 题目 DOM 顺序
+
+  function getStore(qid){ return store[qid]||(store[qid]={wrong:0,marked:false}); }
+  function isDone(qid){ return !!roundState[qid]; }
+
+  function sectionName(el){
+    var n=el;
+    while(n && n!==document.body){
+      if(n.id==="ch5-hw1") return "第5章·作业1";
+      if(n.id==="ch5-hw2") return "第5章·作业2";
+      if(n.id==="ch6-hw")  return "第6章·作业";
+      n=n.parentElement;
+    }
+    return "习题";
+  }
+
+  function parseAnswer(ansText,type){
+    if(type==="judge") return {val:/正确|√|对/.test(ansText)&&!/错误|×|错/.test(ansText)?"√":"×"};
+    var m=ansText.replace(/^答案[：:]\s*/,"").match(/[A-E]/g)||[];
+    return {val:m};
+  }
+
+  function extractLetters(html){
+    var re=/([A-E])、/g,m,hits=[];
+    while((m=re.exec(html))) hits.push({l:m[1],pos:m.index});
+    var out=[];
+    for(var k=0;k<hits.length;k++){
+      var start=hits[k].pos+hits[k].l.length+1;
+      var end=(k+1<hits.length)?hits[k+1].pos:html.length;
+      var t=html.slice(start,end).replace(/<br\s*\/?>/gi," ").replace(/<[^>]+>/g,"").replace(/[\u3000\s]+/g," ").trim();
+      if(t) out.push({l:hits[k].l,t:t});
+    }
+    return out;
+  }
+
+  function buildArea(qEl,qid,info){
+    var area=document.createElement("div");
+    area.className="quiz-area";
+    info.area=area;
+
+    var head=document.createElement("div");
+    head.className="qa-head";
+    var title=document.createElement("span"); title.className="qa-title"; title.textContent="✍️ 作答区";
+    var stat=document.createElement("span"); stat.className="qa-stat"; stat.id="qs-"+qid;
+    var flag=document.createElement("button"); flag.className="qa-flag"+(getStore(qid).marked?" on":""); flag.id="qf-"+qid;
+    flag.textContent=getStore(qid).marked?"★ 已标记错题":"☆ 标记此题做错";
+    head.appendChild(title); head.appendChild(stat); head.appendChild(flag);
+    area.appendChild(head);
+
+    var optsWrap=document.createElement("div"); optsWrap.className="qopts";
+    var btns=[];
+    info.letters.forEach(function(L){
+      var b=document.createElement("div");
+      b.className="qopt"; b.id="qo-"+qid+"-"+L.l; b.dataset.l=L.l;
+      var ol=document.createElement("span"); ol.className="ol"; ol.textContent=L.l;
+      var tx=document.createElement("span"); tx.textContent=L.t;
+      b.appendChild(ol); b.appendChild(tx);
+      optsWrap.appendChild(b); btns.push(b);
+    });
+    area.appendChild(optsWrap);
+
+    var fb=document.createElement("div"); fb.className="qfb"; fb.id="qb-"+qid;
+    area.appendChild(fb);
+
+    if(info.type==="multi"){
+      var submit=document.createElement("button"); submit.className="qsub"; submit.textContent="提交答案（可多选）";
+      area.appendChild(submit);
+      info.submit=submit;
+    }
+    if(info.type==="self"){
+      var selfRow=document.createElement("div"); selfRow.className="qself-row";
+      var good=document.createElement("button"); good.className="qself"; good.textContent="✓ 我答对了";
+      var bad=document.createElement("button"); bad.className="qself bad"; bad.textContent="✗ 我答错了";
+      selfRow.appendChild(good); selfRow.appendChild(bad);
+      area.appendChild(selfRow);
+      info.good=good; info.bad=bad;
+    }
+
+    var det=qEl.querySelector("details");
+    if(det) qEl.insertBefore(area,det); else qEl.appendChild(area);
+    info.btns=btns;
+
+    function refreshStat(){
+      var s=store[qid]||{};
+      stat.innerHTML="累计答错 <b>"+(s.wrong||0)+"</b> 次"+(roundState[qid]?" · 本轮已答":"");
+    }
+    info.refreshStat=refreshStat;
+    refreshStat();
+
+    flag.addEventListener("click",function(){
+      var s=getStore(qid);
+      s.marked=!s.marked; save();
+      flag.classList.toggle("on",s.marked);
+      flag.textContent=s.marked?"★ 已标记错题":"☆ 标记此题做错";
+      updateStats();
+      toast(s.marked?"已标记，错题本里能看到":"已取消标记");
+    });
+
+    function revealAnswer(){
+      var d=qEl.querySelector("details");
+      if(d) d.open=true;
+      qEl.scrollIntoView({behavior:"smooth",block:"center"});
+    }
+
+    function finish(correct,chosen){
+      if(roundState[qid]) return;
+      roundState[qid]={correct:correct};
+      roundDone++; if(correct) roundCorrect++;
+
+      var s=getStore(qid);
+      if(info.type==="self"){
+        if(!correct) s.wrong=(s.wrong||0)+1;
+      } else {
+        if(correct){
+          btns.forEach(function(b){ b.classList.remove("sel"); if(info.ans.val.indexOf(b.dataset.l)>=0) b.classList.add("correct"); });
+        }else{
+          btns.forEach(function(b){
+            b.classList.remove("sel");
+            if(info.ans.val.indexOf(b.dataset.l)>=0) b.classList.add("correct");
+            else if(chosen.indexOf(b.dataset.l)>=0) b.classList.add("wrong");
+            else b.classList.add("dim");
+          });
+          s.wrong=(s.wrong||0)+1;
+        }
+      }
+      save(); refreshStat(); updateStats();
+      fb.className="qfb show "+(correct?"ok":"no");
+      fb.innerHTML=(correct?"✅ 答对了！":"❌ 答错了。")+'<a class="lk">查看解析 ▸</a>';
+      fb.querySelector(".lk").addEventListener("click",revealAnswer);
+    }
+
+    if(info.type==="multi"){
+      info.submit.addEventListener("click",function(){
+        if(isDone(qid)){ toast("本轮已作答，点右下角『清零本轮』可再做"); return; }
+        var chosen=btns.filter(function(b){return b.classList.contains("sel");}).map(function(b){return b.dataset.l;});
+        if(!chosen.length){ toast("先选至少一个选项"); return; }
+        var a=info.ans.val.slice().sort().join(""), c=chosen.slice().sort().join("");
+        finish(a===c,chosen);
+      });
+    }
+    if(info.type==="self"){
+      info.good.addEventListener("click",function(){ if(!isDone(qid)) finish(true,[]); });
+      info.bad.addEventListener("click",function(){ if(!isDone(qid)) finish(false,[]); });
+    }
+    btns.forEach(function(b){
+      b.addEventListener("click",function(){
+        if(isDone(qid)){ toast("本轮已作答，点右下角『清零本轮』可再做"); return; }
+        if(info.type==="multi"){ b.classList.toggle("sel"); return; }
+        if(info.type==="self"){ return; }
+        var chosen=[b.dataset.l];
+        finish(info.ans.val.indexOf(b.dataset.l)>=0,chosen);
+      });
+    });
+  }
+
+  function init(){
+    document.querySelectorAll(".q").forEach(function(qEl,i){
+      var qid="q"+i;
+      var qt=qEl.querySelector(".qt");
+      var tag=qEl.querySelector(".tag");
+      var tc=tag?(tag.className.match(/t-\w+/)||[""])[0]:"";
+      var type = tc==="t-choose"?"single":tc==="t-multi"?"multi":tc==="t-judge"?"judge":"self";
+      var ansEl=qEl.querySelector(".ans");
+      var ansTxt=ansEl?ansEl.textContent:"";
+
+      var letters=[];
+      if(type==="single"||type==="multi"){
+        letters=extractLetters(qt.innerHTML);
+      }else if(type==="judge"){
+        letters=[{l:"√",t:"正确"},{l:"×",t:"错误"}];
+      }
+      var info={
+        qid:qid, type:type, letters:letters, ans:parseAnswer(ansTxt,type),
+        section:sectionName(qEl),
+        title:(qt?qt.innerText:"").replace(/^\s*\d+\s*/,"").replace(/\s+/g," ").slice(0,42)
+      };
+      qmap[qid]=info; order.push(qid);
+      buildArea(qEl,qid,info);
+    });
+    updateStats();
+  }
+
+  function updateStats(){
+    document.getElementById("stDone").textContent=roundDone;
+    document.getElementById("stCorrect").textContent=roundCorrect;
+    var tw=0,marked=0;
+    for(var id in store){ tw+=(store[id].wrong||0); if(store[id].marked) marked++; }
+    document.getElementById("stTotalWrong").textContent=tw;
+    document.getElementById("stMarked").textContent=marked;
+  }
+
+  function resetAreaVisual(info){
+    info.btns.forEach(function(b){ b.classList.remove("sel","correct","wrong","dim"); });
+    var fb=info.area.querySelector(".qfb"); if(fb){ fb.className="qfb"; fb.innerHTML=""; }
+    if(info.refreshStat) info.refreshStat();
+  }
+
+  function clearRound(){
+    roundState={}; roundDone=0; roundCorrect=0;
+    order.forEach(function(id){ resetAreaVisual(qmap[id]); });
+    updateStats();
+    toast("本轮已清零，可以在同一批题上再做一遍（错题记忆保留）");
+  }
+
+  function clearAll(){
+    if(!confirm("确定清空全部刷题记录吗？包括每道题的累计答错次数和标记。此操作不可撤销。")) return;
+    store={}; save();
+    roundState={}; roundDone=0; roundCorrect=0;
+    order.forEach(function(id){
+      resetAreaVisual(qmap[id]);
+      var f=document.getElementById("qf-"+id);
+      if(f){ f.classList.remove("on"); f.textContent="☆ 标记此题做错"; }
+    });
+    updateStats();
+    toast("已清空全部记录");
+  }
+
+  function openWrongBook(){
+    var list=[];
+    order.forEach(function(id){
+      var s=store[id]||{};
+      if((s.wrong||0)>0||s.marked) list.push({id:id,wrong:s.wrong||0,marked:!!s.marked,info:qmap[id]});
+    });
+    list.sort(function(a,b){ return (b.wrong-a.wrong)||((b.marked?1:0)-(a.marked?1:0)); });
+    var box=document.getElementById("qmodalList");
+    var sub=document.getElementById("qmodalSub");
+    sub.textContent="共 "+list.length+" 道错题，按累计答错次数从高到低排列，点条目跳到该题。答错越多越靠前，优先攻这些。";
+    if(!list.length){
+      box.innerHTML='<div class="wempty">还没有错题记录。去做几道题吧——答错的会自动出现在这里，也可以手动"标记此题做错"。</div>';
+    }else{
+      var tn={single:"单选",multi:"多选",judge:"判断",self:"主观"};
+      box.innerHTML=list.map(function(x){
+        return '<div class="wrow" data-id="'+x.id+'">'+
+          '<div class="wrank">'+x.wrong+'</div>'+
+          '<div class="wmain"><div class="wt">'+x.info.title+'</div>'+
+          '<div class="wm">'+x.info.section+' · '+tn[x.info.type]+
+          ' · <span class="bad">错 '+x.wrong+' 次</span>'+(x.marked?' · ★标记':'')+'</div></div></div>';
+      }).join("");
+      Array.prototype.forEach.call(box.querySelectorAll(".wrow"),function(r){
+        r.addEventListener("click",function(){
+          var el=qmap[r.dataset.id].qEl;
+          closeWrongBook();
+          el.scrollIntoView({behavior:"smooth",block:"center"});
+          el.classList.remove("qhl"); void el.offsetWidth; el.classList.add("qhl");
+        });
+      });
+    }
+    document.getElementById("qmodal").classList.add("open");
+  }
+  function closeWrongBook(){ document.getElementById("qmodal").classList.remove("open"); }
+
+  function exportProgress(){
+    var payload={app:"国民经济统计第5-6章刷题",key:KEY,exportedAt:new Date().toISOString(),data:store};
+    var blob=new Blob([JSON.stringify(payload,null,2)],{type:"application/json"});
+    var url=URL.createObjectURL(blob);
+    var a=document.createElement("a");
+    a.href=url; a.download="国民经济统计_刷题进度.json";
+    document.body.appendChild(a); a.click(); document.body.removeChild(a);
+    setTimeout(function(){ URL.revokeObjectURL(url); },1000);
+    var n=0; for(var k in store){ if((store[k].wrong||0)>0||store[k].marked) n++; }
+    toast("已导出进度（"+n+" 道有记录的题），把这个文件存好，换设备时导入");
+  }
+
+  function refreshAllFromStore(){
+    roundState={}; roundDone=0; roundCorrect=0;
+    order.forEach(function(id){
+      resetAreaVisual(qmap[id]);
+      var f=document.getElementById("qf-"+id);
+      var marked=!!(store[id]&&store[id].marked);
+      if(f){ f.classList.toggle("on",marked); f.textContent=marked?"★ 已标记错题":"☆ 标记此题做错"; }
+      if(qmap[id]&&qmap[id].refreshStat) qmap[id].refreshStat();
+    });
+    updateStats();
+  }
+
+  function importProgress(file){
+    var reader=new FileReader();
+    reader.onload=function(){
+      var obj;
+      try{ obj=JSON.parse(reader.result); }catch(e){ toast("文件不是有效的 JSON，导入失败"); return; }
+      var data=(obj&&obj.data&&typeof obj.data==="object")?obj.data:obj;
+      if(!data||typeof data!=="object"||Array.isArray(data)){ toast("进度文件格式不对，导入失败"); return; }
+      var clean={};
+      Object.keys(data).forEach(function(k){
+        var v=data[k]||{};
+        clean[k]={wrong:Math.max(0,parseInt(v.wrong,10)||0),marked:!!v.marked};
+      });
+      var cnt=0; for(var k2 in clean){ if(clean[k2].wrong>0||clean[k2].marked) cnt++; }
+      if(!confirm("确认导入？将用文件里的记录覆盖本机当前进度（"+cnt+" 道有记录的题）。建议先『导出进度』备份当前记录。")) return;
+      store=clean; save(); refreshAllFromStore();
+      toast("导入成功，恢复 "+cnt+" 道题的记录");
+    };
+    reader.onerror=function(){ toast("读取文件失败"); };
+    reader.readAsText(file);
+  }
+
+  function bindToolbar(){
+    document.getElementById("qbToggle").addEventListener("click",function(){
+      document.getElementById("qbPanel").classList.toggle("open");
+    });
+    document.getElementById("btnWrongBook").addEventListener("click",openWrongBook);
+    document.getElementById("qmodalClose").addEventListener("click",closeWrongBook);
+    document.getElementById("qmodal").addEventListener("click",function(e){ if(e.target===this) closeWrongBook(); });
+    document.getElementById("btnClearRound").addEventListener("click",clearRound);
+    document.getElementById("btnClearAll").addEventListener("click",clearAll);
+    document.getElementById("btnExport").addEventListener("click",exportProgress);
+    var importFile=document.getElementById("importFile");
+    document.getElementById("btnImport").addEventListener("click",function(){ importFile.value=""; importFile.click(); });
+    importFile.addEventListener("change",function(){ if(importFile.files&&importFile.files[0]) importProgress(importFile.files[0]); });
+    document.addEventListener("keydown",function(e){ if(e.key==="Escape") closeWrongBook(); });
+  }
+
+  if(document.readyState==="loading") document.addEventListener("DOMContentLoaded",function(){init();bindToolbar();});
+  else { init(); bindToolbar(); }
+})();
+</script>
+
+</body>
+</html>
