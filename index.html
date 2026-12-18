@@ -32,6 +32,27 @@ a{color:var(--blue);text-decoration:none}
 .toc h3{margin:0 0 10px;font-size:15px}
 .toc ol{margin:0;padding-left:20px}
 .toc li{margin:3px 0}
+/* 吸顶章节导航条 */
+.topnav{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.97);border:1px solid var(--line);
+  border-radius:12px;padding:9px 12px;margin-bottom:18px;box-shadow:0 6px 20px rgba(20,40,80,.12);
+  display:flex;align-items:center;gap:8px;flex-wrap:wrap;backdrop-filter:blur(6px)}
+.topnav .tn-label{font-size:12px;color:var(--sub);font-weight:600;white-space:nowrap}
+.topnav .tn-link{font-size:12.5px;color:var(--ink);text-decoration:none;padding:5px 9px;border-radius:7px;
+  border:1px solid var(--line);background:#fff;cursor:pointer;white-space:nowrap}
+.topnav .tn-link:hover{background:var(--blue-l,#eef4ff);border-color:var(--blue)}
+.topnav .tn-sep{width:1px;height:20px;background:var(--line);margin:0 2px}
+.topnav .tn-redo{font-size:12px;color:var(--red);border:1px solid var(--red);background:#fff;
+  padding:5px 9px;border-radius:7px;cursor:pointer;white-space:nowrap}
+.topnav .tn-redo:hover{background:var(--red-l)}
+.topnav .tn-all{margin-left:auto;font-size:12px;color:var(--blue);border:1px solid var(--blue);background:#fff;
+  padding:5px 10px;border-radius:7px;cursor:pointer;white-space:nowrap}
+.topnav .tn-all:hover{background:var(--blue-l,#eef4ff)}
+/* 章节内重做按钮 */
+.sec-redo{font-size:11.5px;color:var(--red);border:1px solid var(--red);background:#fff;
+  padding:3px 10px;border-radius:7px;cursor:pointer;margin-left:auto}
+.sec-redo:hover{background:var(--red-l)}
+.sec-head{display:flex;align-items:center;gap:8px}
+@media(max-width:720px){.topnav{gap:5px;padding:8px}.topnav .tn-label{display:none}.topnav .tn-link{padding:4px 6px;font-size:11.5px}}
 .chapter{background:var(--card);border:1px solid var(--line);border-radius:16px;
   padding:24px;margin-bottom:26px;box-shadow:0 2px 10px rgba(20,40,80,.04)}
 .sec{margin:22px 0 0;padding-top:18px;border-top:1px dashed var(--line)}
@@ -173,6 +194,23 @@ details[open] summary::before{content:"▾ "}
     <span>第5章 资金流量核算</span><span>第6章 资产负债核算</span>
     <span>作业1 + 作业2 + 第6章作业</span><span>知识点 · 答案 · 做法 · 易错点</span>
   </div>
+</div>
+
+<!-- ===== 吸顶章节导航条 ===== -->
+<div class="topnav" id="topnav">
+  <span class="tn-label">跳转到：</span>
+  <a class="tn-link" href="#ch5">第5章</a>
+  <a class="tn-link" href="#ch5-hw1">作业1</a>
+  <a class="tn-link" href="#ch5-hw2">作业2</a>
+  <a class="tn-link" href="#ch6">第6章</a>
+  <a class="tn-link" href="#formula">公式</a>
+  <a class="tn-link" href="#trap">易错</a>
+  <span class="tn-sep"></span>
+  <span class="tn-label">重做本章：</span>
+  <button class="tn-redo" data-redo="ch5-hw1">第5章作业1</button>
+  <button class="tn-redo" data-redo="ch5-hw2">第5章作业2</button>
+  <button class="tn-redo" data-redo="ch6-hw">第6章</button>
+  <button class="tn-all" id="tnClearAll">🔄 清零全部本轮</button>
 </div>
 
 <div class="toc">
@@ -330,7 +368,7 @@ details[open] summary::before{content:"▾ "}
   </div>
   <!-- ===== 作业1 ===== -->
   <div class="sec" id="ch5-hw1">
-    <h3>5.2 第5章作业1 逐题精讲</h3>
+    <div class="sec-head"><h3>5.2 第5章作业1 逐题精讲</h3><button class="sec-redo" data-redo="ch5-hw1">🔄 重做本章</button></div>
 
     <h4>一、单项选择题</h4>
 
@@ -682,7 +720,7 @@ details[open] summary::before{content:"▾ "}
 
   <!-- ===== 作业2 ===== -->
   <div class="sec" id="ch5-hw2">
-    <h3>5.3 第5章作业2 逐题精讲</h3>
+    <div class="sec-head"><h3>5.3 第5章作业2 逐题精讲</h3><button class="sec-redo" data-redo="ch5-hw2">🔄 重做本章</button></div>
 
     <h4>一、单项选择题</h4>
 
@@ -1143,7 +1181,7 @@ details[open] summary::before{content:"▾ "}
   </div>
 
   <div class="sec" id="ch6-hw">
-    <h3>6.2 第6章作业 逐题精讲</h3>
+    <div class="sec-head"><h3>6.2 第6章作业 逐题精讲</h3><button class="sec-redo" data-redo="ch6-hw">🔄 重做本章</button></div>
 
     <h4>一、单项选择题</h4>
 
@@ -1474,7 +1512,7 @@ details[open] summary::before{content:"▾ "}
     <input type="file" id="importFile" accept=".json,application/json" style="display:none">
     <div class="qb-note">错题记忆存在本机浏览器里，关掉网页再打开也还在。<b>换电脑/换浏览器</b>时：先在这台"导出进度"存成文件，在新设备"导入进度"即可恢复。点"清零本轮"只清这一轮痕迹，错题记忆保留。</div>
   </div>
-  <button class="qb-toggle" id="qbToggle" title="刷题记录">🎯</button>
+  <button class="qb-toggle" id="qbToggle" title="刷题记录 / 清零 / 错题本"><span style="font-size:20px">🎯</span><span style="display:block;font-size:10px;line-height:1;margin-top:2px">刷题·清零</span></button>
 </div>
 
 <!-- ===== 错题本弹层 ===== -->
@@ -1517,15 +1555,17 @@ details[open] summary::before{content:"▾ "}
   function getStore(qid){ return store[qid]||(store[qid]={wrong:0,marked:false}); }
   function isDone(qid){ return !!roundState[qid]; }
 
-  function sectionName(el){
+  function sectionKeyOf(el){
     var n=el;
     while(n && n!==document.body){
-      if(n.id==="ch5-hw1") return "第5章·作业1";
-      if(n.id==="ch5-hw2") return "第5章·作业2";
-      if(n.id==="ch6-hw")  return "第6章·作业";
+      if(n.id==="ch5-hw1"||n.id==="ch5-hw2"||n.id==="ch6-hw") return n.id;
       n=n.parentElement;
     }
-    return "习题";
+    return "";
+  }
+  function sectionName(el){
+    var k=sectionKeyOf(el);
+    return k==="ch5-hw1"?"第5章·作业1":k==="ch5-hw2"?"第5章·作业2":k==="ch6-hw"?"第6章·作业":"习题";
   }
 
   function parseAnswer(ansText,type){
@@ -1685,7 +1725,7 @@ details[open] summary::before{content:"▾ "}
       }
       var info={
         qid:qid, type:type, letters:letters, ans:parseAnswer(ansTxt,type),
-        section:sectionName(qEl),
+        section:sectionName(qEl), secKey:sectionKeyOf(qEl),
         title:(qt?qt.innerText:"").replace(/^\s*\d+\s*/,"").replace(/\s+/g," ").slice(0,42)
       };
       qmap[qid]=info; order.push(qid);
@@ -1714,6 +1754,23 @@ details[open] summary::before{content:"▾ "}
     order.forEach(function(id){ resetAreaVisual(qmap[id]); });
     updateStats();
     toast("本轮已清零，可以在同一批题上再做一遍（错题记忆保留）");
+  }
+
+  function clearSection(key){
+    var names={ "ch5-hw1":"第5章作业1", "ch5-hw2":"第5章作业2", "ch6-hw":"第6章" };
+    var name=names[key]||"本章";
+    var cnt=0;
+    order.forEach(function(id){
+      if(qmap[id].secKey!==key) return;
+      if(roundState[id]) delete roundState[id];
+      resetAreaVisual(qmap[id]);
+      cnt++;
+    });
+    // 重算本轮计数
+    roundDone=0; roundCorrect=0;
+    order.forEach(function(id){ if(roundState[id]){ roundDone++; if(roundState[id].correct) roundCorrect++; } });
+    updateStats();
+    toast("已清零「"+name+"」共 "+cnt+" 题，可单独重做本章（错题记忆保留）");
   }
 
   function clearAll(){
@@ -1817,6 +1874,11 @@ details[open] summary::before{content:"▾ "}
     document.getElementById("qmodal").addEventListener("click",function(e){ if(e.target===this) closeWrongBook(); });
     document.getElementById("btnClearRound").addEventListener("click",clearRound);
     document.getElementById("btnClearAll").addEventListener("click",clearAll);
+    // 按章重做（吸顶条 + 各章节标题共用）
+    Array.prototype.forEach.call(document.querySelectorAll("[data-redo]"),function(b){
+      b.addEventListener("click",function(){ clearSection(b.getAttribute("data-redo")); });
+    });
+    document.getElementById("tnClearAll").addEventListener("click",clearRound);
     document.getElementById("btnExport").addEventListener("click",exportProgress);
     var importFile=document.getElementById("importFile");
     document.getElementById("btnImport").addEventListener("click",function(){ importFile.value=""; importFile.click(); });
