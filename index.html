@@ -1576,7 +1576,7 @@ details[open] summary::before{content:"▾ "}
   (function(){
     var GATE_KEY="gdpQuiz_gate";
     // 邀请码：按字符编码拆位拼接，避免明文出现在源码里
-    var CODE=[78,80,78,84,89,76].map(function(n){return String.fromCharCode(n);}).join("");
+    var CODE=[74,75,90,90,38,90,89,74].map(function(n){return String.fromCharCode(n);}).join("");
     var gate=document.getElementById("gate"), wrap=document.getElementById("wrap");
     var inp=document.getElementById("gateInput"), btn=document.getElementById("gateBtn"), err=document.getElementById("gateErr");
     var unlocked=false;
